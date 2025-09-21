@@ -1,0 +1,7 @@
+RewriteEngine On
+RewriteBase /BC/
+
+# Ha a fájl vagy könyvtár nem létezik, továbbítsd az index.php-hoz
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.*)$ index.php [QSA,L]

@@ -1,0 +1,205 @@
+
+services:
+  web:
+    build:
+      # Build context: melyik könyvtárból építsük
+      context: ./web
+      # Dockerfile neve és helye
+      dockerfile: Dockerfile
+
+    container_name: bc_web
+
+    ports:
+      - "80:80"
+
+    volumes:
+      - ./web/app:/app
+
+    networks:
+      - bc_network
+
+    restart: unless-stopped
+
+
+  ab:
+    # Hivatalos MariaDB 10.5 képfájl
+    # Ez a verzió stabil és Laravel-lel kompatibilis
+    image: mariadb:10.5
+    
+    # Konténer egyedi neve
+    container_name: bc_ab
+    
+    # Port mapping: külső hozzáférés az adatbázishoz
+    # Hasznos fejlesztéshez és külső eszközökhöz (pl. MySQL Workbench)
+    ports:
+      - "3306:3306"
+    
+    # MariaDB specifikus környezeti változók
+    # Ezek beállítják az adatbázist első indításkor
+    environment:
+      # Root felhasználó jelszava (adminisztrációs célokra)
+      MYSQL_ROOT_PASSWORD: root_password
+      # Automatikusan létrehozandó adatbázis
+      MYSQL_DATABASE: db_blathy_challenge
+      # Alkalmazás-specifikus felhasználó neve
+      MYSQL_USER: user_blathy_challenge
+      # Alkalmazás-specifikus felhasználó jelszava
+      MYSQL_PASSWORD: Password123
+    
+    # Volume mount-ok az adatperzisztencia és inicializálás céljából
+    volumes:
+      # Perzisztens adattárolás: az adatok túlélik a konténer újraindítását
+      #- mariadb_data:/var/lib/mysql
+      - ./ab/adatok:/var/lib/mysql
+      # Inicializáló SQL script automatikus futtatása
+      # Ez létrehozza a kezdeti adatbázis struktúrát
+      - ./ab/init.sql:/docker-entrypoint-initdb.d/init.sql
+    
+    # Hálózat csatlakozás
+    networks:
+      - bc_network
+    
+    # Újraindítási szabály
+    restart: unless-stopped
+
+  mqtt:
+    # Hivatalos MariaDB 10.5 képfájl
+    # Ez a verzió stabil és Laravel-lel kompatibilis
+    image: eclipse-mosquitto
+    
+    # Konténer egyedi neve
+    container_name: bc_mqtt
+    
+    # Port mapping: külső hozzáférés az adatbázishoz
+    # Hasznos fejlesztéshez és külső eszközökhöz (pl. MySQL Workbench)
+    ports:
+      - "1883:1883"
+    
+    # Volume mount-ok az adatperzisztencia és inicializálás céljából
+    volumes:
+      # Perzisztens adattárolás: az adatok túlélik a konténer újraindítását
+      - ./mqtt/config:/mosquitto/config
+      - ./mqtt/data:/mosquitto/data
+      - ./mqtt/log:/mosquitto/log
+    
+    # Hálózat csatlakozás
+    networks:
+      - bc_network
+    
+    # Újraindítási szabály
+    restart: unless-stopped
+
+  mqtt-worker:
+      build: ./mqtt-worker
+      container_name: bc_mqtt-worker
+      depends_on:
+        - mqtt
+        - ab
+      volumes:
+        #- ./mqtt-worker/app:/app
+        - ./mqtt-worker/app/mqtt-worker.php:/app/mqtt-worker.php
+      networks:
+        - bc_network
+      restart: unless-stopped
+
+  mqtt2:
+    # Hivatalos MariaDB 10.5 képfájl
+    # Ez a verzió stabil és Laravel-lel kompatibilis
+    image: eclipse-mosquitto
+    
+    # Konténer egyedi neve
+    container_name: bc_mqtt2
+    
+    # Port mapping: külső hozzáférés az adatbázishoz
+    # Hasznos fejlesztéshez és külső eszközökhöz (pl. MySQL Workbench)
+    ports:
+      - "1884:1883"
+    
+    # Volume mount-ok az adatperzisztencia és inicializálás céljából
+    #volumes:
+      # Perzisztens adattárolás: az adatok túlélik a konténer újraindítását
+      #- ./docker/mqtt/config:/mosquitto/config
+      #- ./docker/mqtt/data:/mosquitto/data
+      #- ./docker/mqtt/log:/mosquitto/log
+    
+    # Hálózat csatlakozás
+    networks:
+      - bc_network
+    
+    # Újraindítási szabály
+    restart: unless-stopped
+
+
+  mqtt_topic_initializer:
+    image: eclipse-mosquitto
+    container_name: bc_mqtt_topic_initializer
+    depends_on:
+      - mqtt
+    entrypoint: >
+      sh -c "
+        sleep 2 &&
+        mosquitto_pub -h mqtt -u ipinfo -P Password123 -t 'blathy/challenge/online' -m '0' -r &&
+        mosquitto_pub -h mqtt -u ipinfo -P Password123 -t 'blathy/challenge/level' -m '0' -r &&
+        mosquitto_pub -h mqtt -u ipinfo -P Password123 -t 'blathy/challenge/source' -m '-1' -r &&
+        mosquitto_pub -h mqtt -u ipinfo -P Password123 -t 'blathy/challenge/ip' -m '-' -r &&
+        mosquitto_pub -h mqtt -u ipinfo -P Password123 -t 'blathy/challenge/pincode' -m '-' -r &&
+        mosquitto_pub -h mqtt -u ipinfo -P Password123 -t 'blathy/challenge/studentid' -m '-' -r
+      "
+    networks:
+      - bc_network
+    restart: "no"
+
+
+  # ===================================================================
+  # PHPMYADMIN KONTÉNER
+  # ===================================================================
+  # phpMyAdmin webes felület az adatbázis kényelmes kezeléséhez
+  phpmyadmin:
+    # Hivatalos phpMyAdmin képfájl legfrissebb verziója
+    image: phpmyadmin/phpmyadmin:latest
+    
+    # Konténer egyedi neve
+    container_name: bc_phpmyadmin
+    
+    # Port mapping: webes felület elérése
+    # http://localhost:8081 címen érhető el
+    ports:
+      - "8001:80"
+    
+    # phpMyAdmin konfigurációs környezeti változók
+    environment:
+      # A csatlakozni kívánt MySQL/MariaDB szerver hostneve
+      PMA_HOST: ab
+      # A MySQL/MariaDB szerver portja
+      PMA_PORT: 3306
+      # Alapértelmezett bejelentkezési felhasználó
+ #     PMA_USER: root
+      # Alapértelmezett bejelentkezési jelszó
+  #    PMA_PASSWORD: root_password
+      PMA_USER: user_blathy_challenge
+      # Alapértelmezett bejelentkezési jelszó
+      PMA_PASSWORD: Password123
+
+    # Függőség: phpMyAdmin csak a MariaDB indulása után indulhat
+    depends_on:
+      - ab
+    
+    # Hálózat csatlakozás
+    networks:
+      - bc_network
+    
+    # Újraindítási szabály
+    restart: unless-stopped
+
+
+# HÁLÓZATI KONFIGURÁCIÓ
+# =====================================================================
+# Egyéni hálózat létrehozása a konténerek közötti biztonságos kommunikációhoz
+
+networks:
+  # Egyéni bridge hálózat a Bibliotech alkalmazáshoz
+  bc_network:
+    # Bridge driver: alapértelmezett Docker hálózati driver
+    # Lehetővé teszi a konténerek közötti kommunikációt név alapján
+    # Példa: a PHP konténer eléri a MariaDB-t "mariadb" hostname-nel
+    driver: bridge

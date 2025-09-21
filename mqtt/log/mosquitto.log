@@ -1,0 +1,1443 @@
+1758217305: mosquitto version 2.0.22 starting
+1758217305: Config loaded from /mosquitto/config/mosquitto.conf.
+1758217305: Warning: File /mosquitto/config/passwd has world readable permissions. Future versions will refuse to load this file.
+To fix this, use `chmod 0700 /mosquitto/config/passwd`.
+1758217305: Opening ipv4 listen socket on port 1883.
+1758217305: Opening ipv6 listen socket on port 1883.
+1758217305: mosquitto version 2.0.22 running
+1758217343: New connection from 172.18.0.1:48486 on port 1883.
+1758217343: New client connected from 172.18.0.1:48486 as mqtt-explorer-1e9e517d (p2, c1, k60, u'ipinfo').
+1758218119: Client mqtt-explorer-1e9e517d disconnected.
+1758218135: New connection from 172.18.0.1:35264 on port 1883.
+1758218135: New client connected from 172.18.0.1:35264 as mqtt-explorer-1e9e517d (p2, c1, k60, u'ipinfo').
+1758218641: mosquitto version 2.0.22 terminating
+1758218641: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1758219120: mosquitto version 2.0.22 starting
+1758219120: Config loaded from /mosquitto/config/mosquitto.conf.
+1758219120: Warning: File /mosquitto/config/passwd has world readable permissions. Future versions will refuse to load this file.
+To fix this, use `chmod 0700 /mosquitto/config/passwd`.
+1758219120: Opening ipv4 listen socket on port 1883.
+1758219120: Opening ipv6 listen socket on port 1883.
+1758219120: mosquitto version 2.0.22 running
+1758219121: New connection from 172.18.0.1:60924 on port 1883.
+1758219121: New client connected from 172.18.0.1:60924 as mqtt-explorer-1e9e517d (p2, c1, k60, u'ipinfo').
+1758219162: Client mqtt-explorer-1e9e517d disconnected.
+1758219188: New connection from 172.18.0.1:51000 on port 1883.
+1758219188: New client connected from 172.18.0.1:51000 as mqtt-explorer-1e9e517d (p2, c1, k60, u'ipinfo').
+1758219714: New connection from 172.18.0.2:49054 on port 1883.
+1758219714: New client connected from 172.18.0.2:49054 as phpMQTT-web-1911847642 (p2, c1, k10, u'ipinfo').
+1758219714: Client phpMQTT-web-1911847642 disconnected.
+1758219820: New connection from 172.18.0.2:50398 on port 1883.
+1758219820: New client connected from 172.18.0.2:50398 as rest-api (p1, c1, k10, u'ipinfo').
+1758219846: New connection from 172.18.0.2:52792 on port 1883.
+1758219846: New client connected from 172.18.0.2:52792 as phpMQTT-web-1168879447 (p2, c1, k10, u'ipinfo').
+1758219846: Client phpMQTT-web-1168879447 closed its connection.
+1758219861: New connection from 172.18.0.2:55306 on port 1883.
+1758219861: New client connected from 172.18.0.2:55306 as phpMQTT-web-1697203168 (p2, c1, k10, u'ipinfo').
+1758219862: Client phpMQTT-web-1697203168 disconnected.
+1758219971: New connection from 172.18.0.2:48852 on port 1883.
+1758219971: Client rest-api already connected, closing old connection.
+1758219971: New client connected from 172.18.0.2:48852 as rest-api (p1, c1, k10, u'ipinfo').
+1758220246: New connection from 172.18.0.2:52940 on port 1883.
+1758220246: Client rest-api already connected, closing old connection.
+1758220246: New client connected from 172.18.0.2:52940 as rest-api (p1, c1, k10, u'ipinfo').
+1758220246: Client rest-api disconnected.
+1758220283: New connection from 172.18.0.2:45078 on port 1883.
+1758220283: New client connected from 172.18.0.2:45078 as phpMQTT-web-56352272 (p2, c1, k10, u'ipinfo').
+1758220283: Client phpMQTT-web-56352272 closed its connection.
+1758220287: New connection from 172.18.0.2:45094 on port 1883.
+1758220287: New client connected from 172.18.0.2:45094 as rest-api (p1, c1, k10, u'ipinfo').
+1758220287: Client rest-api disconnected.
+1758220788: mosquitto version 2.0.22 terminating
+1758220788: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1758220852: mosquitto version 2.0.22 starting
+1758220852: Config loaded from /mosquitto/config/mosquitto.conf.
+1758220852: Warning: File /mosquitto/config/passwd has world readable permissions. Future versions will refuse to load this file.
+To fix this, use `chmod 0700 /mosquitto/config/passwd`.
+1758220852: Opening ipv4 listen socket on port 1883.
+1758220852: Opening ipv6 listen socket on port 1883.
+1758220852: mosquitto version 2.0.22 running
+1758220853: New connection from 172.18.0.1:50900 on port 1883.
+1758220853: New client connected from 172.18.0.1:50900 as mqtt-explorer-1e9e517d (p2, c1, k60, u'ipinfo').
+1758220881: Client mqtt-explorer-1e9e517d disconnected.
+1758220885: New connection from 172.18.0.1:60950 on port 1883.
+1758220885: New client connected from 172.18.0.1:60950 as mqtt-explorer-1e9e517d (p2, c1, k60, u'ipinfo').
+1758220902: New connection from 172.18.0.2:56396 on port 1883.
+1758220902: New client connected from 172.18.0.2:56396 as rest-api (p1, c1, k10, u'ipinfo').
+1758220958: mosquitto version 2.0.22 terminating
+1758220958: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1758220974: mosquitto version 2.0.22 starting
+1758220974: Config loaded from /mosquitto/config/mosquitto.conf.
+1758220974: Warning: File /mosquitto/config/passwd has world readable permissions. Future versions will refuse to load this file.
+To fix this, use `chmod 0700 /mosquitto/config/passwd`.
+1758220974: Opening ipv4 listen socket on port 1883.
+1758220974: Opening ipv6 listen socket on port 1883.
+1758220974: mosquitto version 2.0.22 running
+1758220975: New connection from 172.18.0.1:51120 on port 1883.
+1758220975: New client connected from 172.18.0.1:51120 as mqtt-explorer-1e9e517d (p2, c1, k60, u'ipinfo').
+1758220976: New connection from 172.18.0.5:51134 on port 1883.
+1758220976: Client auto-4CA19BE6-EC75-37EF-5BE3-2E4449A8D607 disconnected, not authorised.
+1758221004: New connection from 172.18.0.2:38364 on port 1883.
+1758221004: New client connected from 172.18.0.2:38364 as rest-api (p1, c1, k10, u'ipinfo').
+1758221041: mosquitto version 2.0.22 terminating
+1758221041: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1758221176: mosquitto version 2.0.22 starting
+1758221176: Config loaded from /mosquitto/config/mosquitto.conf.
+1758221176: Warning: File /mosquitto/config/passwd has world readable permissions. Future versions will refuse to load this file.
+To fix this, use `chmod 0700 /mosquitto/config/passwd`.
+1758221176: Opening ipv4 listen socket on port 1883.
+1758221176: Opening ipv6 listen socket on port 1883.
+1758221176: mosquitto version 2.0.22 running
+1758221176: New connection from 172.18.0.1:54218 on port 1883.
+1758221176: New client connected from 172.18.0.1:54218 as mqtt-explorer-1e9e517d (p2, c1, k60, u'ipinfo').
+1758221186: Client mqtt-explorer-1e9e517d disconnected.
+1758221188: New connection from 172.18.0.1:51602 on port 1883.
+1758221188: New client connected from 172.18.0.1:51602 as mqtt-explorer-1e9e517d (p2, c1, k60, u'ipinfo').
+1758221206: New connection from 172.18.0.2:37120 on port 1883.
+1758221206: New client connected from 172.18.0.2:37120 as rest-api (p1, c1, k10, u'ipinfo').
+1758221372: New connection from ::1:45754 on port 1883.
+1758221372: Client auto-4933585B-7416-508B-3926-89187D69D451 disconnected, not authorised.
+1758221698: mosquitto version 2.0.22 terminating
+1758221698: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1758221821: mosquitto version 2.0.22 starting
+1758221821: Config loaded from /mosquitto/config/mosquitto.conf.
+1758221821: Warning: File /mosquitto/config/passwd has world readable permissions. Future versions will refuse to load this file.
+To fix this, use `chmod 0700 /mosquitto/config/passwd`.
+1758221821: Opening ipv4 listen socket on port 1883.
+1758221821: Opening ipv6 listen socket on port 1883.
+1758221821: mosquitto version 2.0.22 running
+1758221822: New connection from 172.18.0.1:33948 on port 1883.
+1758221822: New client connected from 172.18.0.1:33948 as mqtt-explorer-1e9e517d (p2, c1, k60, u'ipinfo').
+1758222053: New connection from 172.18.0.2:37286 on port 1883.
+1758222053: Client auto-99883168-BA5E-16D8-C277-3A465EEA954F disconnected, not authorised.
+1758222068: New connection from 172.18.0.2:53028 on port 1883.
+1758222068: Client auto-8E97D71B-8F1C-AA88-7F8E-4B0E59CFEADC disconnected, not authorised.
+1758222081: New connection from 172.18.0.2:37022 on port 1883.
+1758222081: New client connected from 172.18.0.2:37022 as auto-ED566D8E-C62A-341E-510E-C1728E89835D (p2, c1, k60, u'ipinfo').
+1758222081: Client auto-ED566D8E-C62A-341E-510E-C1728E89835D disconnected.
+1758222182: mosquitto version 2.0.22 terminating
+1758222182: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1758222190: mosquitto version 2.0.22 starting
+1758222190: Config loaded from /mosquitto/config/mosquitto.conf.
+1758222190: Warning: File /mosquitto/config/passwd has world readable permissions. Future versions will refuse to load this file.
+To fix this, use `chmod 0700 /mosquitto/config/passwd`.
+1758222190: Opening ipv4 listen socket on port 1883.
+1758222190: Opening ipv6 listen socket on port 1883.
+1758222190: mosquitto version 2.0.22 running
+1758222190: New connection from 172.18.0.1:35148 on port 1883.
+1758222190: New client connected from 172.18.0.1:35148 as mqtt-explorer-1e9e517d (p2, c1, k60, u'ipinfo').
+1758222192: New connection from 172.18.0.6:35302 on port 1883.
+1758222192: New client connected from 172.18.0.6:35302 as auto-4C4C5A96-4E82-115E-92AF-B93388E3CCA1 (p2, c1, k60, u'ipinfo').
+1758222192: Client auto-4C4C5A96-4E82-115E-92AF-B93388E3CCA1 disconnected.
+1758222192: New connection from 172.18.0.6:35310 on port 1883.
+1758222192: New client connected from 172.18.0.6:35310 as auto-5CCE8FCB-FDA1-2686-7ACC-31C604DED20E (p2, c1, k60, u'ipinfo').
+1758222192: Client auto-5CCE8FCB-FDA1-2686-7ACC-31C604DED20E disconnected.
+1758222192: New connection from 172.18.0.6:35312 on port 1883.
+1758222192: New client connected from 172.18.0.6:35312 as auto-441C29CC-2119-CF2E-0A6C-5E8593F6DD58 (p2, c1, k60, u'ipinfo').
+1758222192: Client auto-441C29CC-2119-CF2E-0A6C-5E8593F6DD58 disconnected.
+1758222192: New connection from 172.18.0.6:35316 on port 1883.
+1758222192: New client connected from 172.18.0.6:35316 as auto-5AA7C193-FEDE-A26A-5F63-8735DBFD6A79 (p2, c1, k60, u'ipinfo').
+1758222192: Client auto-5AA7C193-FEDE-A26A-5F63-8735DBFD6A79 disconnected.
+1758222192: New connection from 172.18.0.6:35326 on port 1883.
+1758222192: New client connected from 172.18.0.6:35326 as auto-477CA368-27C0-1E76-3333-C6B9EBC5C6B1 (p2, c1, k60, u'ipinfo').
+1758222192: Client auto-477CA368-27C0-1E76-3333-C6B9EBC5C6B1 disconnected.
+1758222228: mosquitto version 2.0.22 terminating
+1758222228: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1758222236: mosquitto version 2.0.22 starting
+1758222236: Config loaded from /mosquitto/config/mosquitto.conf.
+1758222236: Warning: File /mosquitto/config/passwd has world readable permissions. Future versions will refuse to load this file.
+To fix this, use `chmod 0700 /mosquitto/config/passwd`.
+1758222236: Opening ipv4 listen socket on port 1883.
+1758222236: Opening ipv6 listen socket on port 1883.
+1758222236: mosquitto version 2.0.22 running
+1758222236: New connection from 172.18.0.1:48190 on port 1883.
+1758222236: New client connected from 172.18.0.1:48190 as mqtt-explorer-1e9e517d (p2, c1, k60, u'ipinfo').
+1758222238: New connection from 172.18.0.6:44950 on port 1883.
+1758222238: New client connected from 172.18.0.6:44950 as auto-421793AE-46B2-D872-4382-3A9141CC3CF8 (p2, c1, k60, u'ipinfo').
+1758222238: Client auto-421793AE-46B2-D872-4382-3A9141CC3CF8 disconnected.
+1758222238: New connection from 172.18.0.6:44954 on port 1883.
+1758222238: New client connected from 172.18.0.6:44954 as auto-6D264FAA-0C1F-AA41-5408-2D0F67E9F108 (p2, c1, k60, u'ipinfo').
+1758222238: Client auto-6D264FAA-0C1F-AA41-5408-2D0F67E9F108 disconnected.
+1758222238: New connection from 172.18.0.6:44964 on port 1883.
+1758222238: New client connected from 172.18.0.6:44964 as auto-AC87A5EB-B611-24AF-B151-BB15B0005861 (p2, c1, k60, u'ipinfo').
+1758222238: Client auto-AC87A5EB-B611-24AF-B151-BB15B0005861 disconnected.
+1758222238: New connection from 172.18.0.6:44970 on port 1883.
+1758222238: New client connected from 172.18.0.6:44970 as auto-A8A58862-BD2A-B7CE-B934-5249EC662F2A (p2, c1, k60, u'ipinfo').
+1758222238: Client auto-A8A58862-BD2A-B7CE-B934-5249EC662F2A disconnected.
+1758222238: New connection from 172.18.0.6:44974 on port 1883.
+1758222238: New client connected from 172.18.0.6:44974 as auto-588BDDCF-6C37-B6F9-7165-7009A7B67190 (p2, c1, k60, u'ipinfo').
+1758222238: Client auto-588BDDCF-6C37-B6F9-7165-7009A7B67190 disconnected.
+1758222259: New connection from 172.18.0.4:35132 on port 1883.
+1758222259: New client connected from 172.18.0.4:35132 as rest-api (p1, c1, k10, u'ipinfo').
+1758222260: Client rest-api disconnected.
+1758222309: New connection from 172.18.0.6:34038 on port 1883.
+1758222309: New client connected from 172.18.0.6:34038 as auto-D0A40C5E-435C-EA13-C979-D47632660536 (p2, c1, k60, u'ipinfo').
+1758222309: Client auto-D0A40C5E-435C-EA13-C979-D47632660536 disconnected.
+1758222309: New connection from 172.18.0.6:34054 on port 1883.
+1758222309: New client connected from 172.18.0.6:34054 as auto-2FFA0257-8C7B-442D-17F6-01B9E891C679 (p2, c1, k60, u'ipinfo').
+1758222309: Client auto-2FFA0257-8C7B-442D-17F6-01B9E891C679 disconnected.
+1758222309: New connection from 172.18.0.6:34058 on port 1883.
+1758222309: New client connected from 172.18.0.6:34058 as auto-3A8F8D23-9D05-C803-9C98-11B57E1086D0 (p2, c1, k60, u'ipinfo').
+1758222309: Client auto-3A8F8D23-9D05-C803-9C98-11B57E1086D0 disconnected.
+1758222309: New connection from 172.18.0.6:34060 on port 1883.
+1758222309: New client connected from 172.18.0.6:34060 as auto-37BEC8B0-7DD8-8398-4A3C-12C4CA99E4C5 (p2, c1, k60, u'ipinfo').
+1758222309: Client auto-37BEC8B0-7DD8-8398-4A3C-12C4CA99E4C5 disconnected.
+1758222309: New connection from 172.18.0.6:34070 on port 1883.
+1758222309: New client connected from 172.18.0.6:34070 as auto-4C1FA8DC-AC3B-34A5-59AF-9641A30E93F8 (p2, c1, k60, u'ipinfo').
+1758222309: Client auto-4C1FA8DC-AC3B-34A5-59AF-9641A30E93F8 disconnected.
+1758224036: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1758225837: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1758227063: New connection from 172.18.0.4:48684 on port 1883.
+1758227063: New client connected from 172.18.0.4:48684 as rest-api (p1, c1, k10, u'ipinfo').
+1758227064: Client rest-api disconnected.
+1758227638: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1758229439: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1758229849: New connection from 172.18.0.4:46428 on port 1883.
+1758229849: New client connected from 172.18.0.4:46428 as phpMQTT-web-800206512 (p2, c1, k10, u'ipinfo').
+1758229850: Client phpMQTT-web-800206512 disconnected.
+1758230138: New connection from 172.18.0.4:39164 on port 1883.
+1758230138: New client connected from 172.18.0.4:39164 as rest-api (p1, c1, k10, u'ipinfo').
+1758230139: Client rest-api disconnected.
+1758231240: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1758233041: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1758233402: New connection from 172.18.0.4:44812 on port 1883.
+1758233402: New client connected from 172.18.0.4:44812 as rest-api (p1, c1, k10, u'ipinfo').
+1758233403: Client rest-api disconnected.
+1758233527: mosquitto version 2.0.22 terminating
+1758233527: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1758233598: mosquitto version 2.0.22 starting
+1758233598: Config loaded from /mosquitto/config/mosquitto.conf.
+1758233598: Warning: File /mosquitto/config/passwd has world readable permissions. Future versions will refuse to load this file.
+To fix this, use `chmod 0700 /mosquitto/config/passwd`.
+1758233598: Opening ipv4 listen socket on port 1883.
+1758233598: Opening ipv6 listen socket on port 1883.
+1758233598: mosquitto version 2.0.22 running
+1758233601: New connection from 172.18.0.7:42722 on port 1883.
+1758233601: New client connected from 172.18.0.7:42722 as auto-6A3762B6-EA5B-E2FE-AC9C-DADEBD2BC187 (p2, c1, k60, u'ipinfo').
+1758233601: Client auto-6A3762B6-EA5B-E2FE-AC9C-DADEBD2BC187 disconnected.
+1758233601: New connection from 172.18.0.7:42736 on port 1883.
+1758233601: New client connected from 172.18.0.7:42736 as auto-D8C96161-C606-27FC-B7AD-C8A8742F9D09 (p2, c1, k60, u'ipinfo').
+1758233601: Client auto-D8C96161-C606-27FC-B7AD-C8A8742F9D09 disconnected.
+1758233601: New connection from 172.18.0.7:42748 on port 1883.
+1758233601: New client connected from 172.18.0.7:42748 as auto-ADE068F0-CD3F-3122-9F6A-A43214615E4C (p2, c1, k60, u'ipinfo').
+1758233601: Client auto-ADE068F0-CD3F-3122-9F6A-A43214615E4C disconnected.
+1758233601: New connection from 172.18.0.7:42764 on port 1883.
+1758233601: New client connected from 172.18.0.7:42764 as auto-09967E0B-0D89-A013-6FB0-F693DA480C66 (p2, c1, k60, u'ipinfo').
+1758233601: Client auto-09967E0B-0D89-A013-6FB0-F693DA480C66 disconnected.
+1758233601: New connection from 172.18.0.7:42768 on port 1883.
+1758233601: New client connected from 172.18.0.7:42768 as auto-D2D9A12B-BA48-BAB9-6E57-6C418D42A11C (p2, c1, k60, u'ipinfo').
+1758233601: Client auto-D2D9A12B-BA48-BAB9-6E57-6C418D42A11C disconnected.
+1758233616: mosquitto version 2.0.22 terminating
+1758233616: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1758301215: mosquitto version 2.0.22 starting
+1758301215: Config loaded from /mosquitto/config/mosquitto.conf.
+1758301215: Warning: File /mosquitto/config/passwd has world readable permissions. Future versions will refuse to load this file.
+To fix this, use `chmod 0700 /mosquitto/config/passwd`.
+1758301215: Opening ipv4 listen socket on port 1883.
+1758301215: Opening ipv6 listen socket on port 1883.
+1758301215: mosquitto version 2.0.22 running
+1758301217: New connection from 172.18.0.7:52336 on port 1883.
+1758301217: New client connected from 172.18.0.7:52336 as auto-9323C390-2A07-6B2D-2AC9-5EE3B6CB8B8A (p2, c1, k60, u'ipinfo').
+1758301217: Client auto-9323C390-2A07-6B2D-2AC9-5EE3B6CB8B8A disconnected.
+1758301217: New connection from 172.18.0.7:52350 on port 1883.
+1758301217: New client connected from 172.18.0.7:52350 as auto-F0665CC8-EEB7-B443-1DB8-49A681115F0F (p2, c1, k60, u'ipinfo').
+1758301217: Client auto-F0665CC8-EEB7-B443-1DB8-49A681115F0F disconnected.
+1758301217: New connection from 172.18.0.7:52360 on port 1883.
+1758301217: New client connected from 172.18.0.7:52360 as auto-DBAC02FF-418F-1CFA-C107-7B6401EEF3C3 (p2, c1, k60, u'ipinfo').
+1758301217: Client auto-DBAC02FF-418F-1CFA-C107-7B6401EEF3C3 disconnected.
+1758301217: New connection from 172.18.0.7:52362 on port 1883.
+1758301217: New client connected from 172.18.0.7:52362 as auto-40D20312-BD80-C73E-0559-40E34DC6A76F (p2, c1, k60, u'ipinfo').
+1758301217: Client auto-40D20312-BD80-C73E-0559-40E34DC6A76F disconnected.
+1758301217: New connection from 172.18.0.7:52378 on port 1883.
+1758301217: New client connected from 172.18.0.7:52378 as auto-C3188B79-1EB7-373C-4D5F-5C8A10CBDD07 (p2, c1, k60, u'ipinfo').
+1758301217: Client auto-C3188B79-1EB7-373C-4D5F-5C8A10CBDD07 disconnected.
+1758303015: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1758304542: mosquitto version 2.0.22 terminating
+1758304542: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1758305166: mosquitto version 2.0.22 starting
+1758305166: Config loaded from /mosquitto/config/mosquitto.conf.
+1758305166: Warning: File /mosquitto/config/passwd has world readable permissions. Future versions will refuse to load this file.
+To fix this, use `chmod 0700 /mosquitto/config/passwd`.
+1758305166: Opening ipv4 listen socket on port 1883.
+1758305166: Opening ipv6 listen socket on port 1883.
+1758305166: mosquitto version 2.0.22 running
+1758305168: New connection from 172.18.0.7:49174 on port 1883.
+1758305168: New client connected from 172.18.0.7:49174 as php-mqtt-worker (p1, c1, k60, u'ipinfo').
+1758305168: New connection from 172.18.0.6:39226 on port 1883.
+1758305168: New client connected from 172.18.0.6:39226 as auto-072CD711-A599-8CBD-9797-2B770FBEBAF2 (p2, c1, k60, u'ipinfo').
+1758305168: Client auto-072CD711-A599-8CBD-9797-2B770FBEBAF2 disconnected.
+1758305168: New connection from 172.18.0.6:39228 on port 1883.
+1758305168: New client connected from 172.18.0.6:39228 as auto-D5398E7C-7981-EEB0-360F-C2269F464C8E (p2, c1, k60, u'ipinfo').
+1758305168: Client auto-D5398E7C-7981-EEB0-360F-C2269F464C8E disconnected.
+1758305168: New connection from 172.18.0.6:39240 on port 1883.
+1758305168: New client connected from 172.18.0.6:39240 as auto-43FD3E68-6A49-DDDE-15E5-9161426136AA (p2, c1, k60, u'ipinfo').
+1758305168: Client auto-43FD3E68-6A49-DDDE-15E5-9161426136AA disconnected.
+1758305168: New connection from 172.18.0.6:39254 on port 1883.
+1758305168: New client connected from 172.18.0.6:39254 as auto-C0FC517E-ED21-5F67-2919-503707EBA0C8 (p2, c1, k60, u'ipinfo').
+1758305168: Client auto-C0FC517E-ED21-5F67-2919-503707EBA0C8 disconnected.
+1758305168: New connection from 172.18.0.6:39270 on port 1883.
+1758305168: New client connected from 172.18.0.6:39270 as auto-E1B331AD-F658-84E3-8D51-0ADFC159B38A (p2, c1, k60, u'ipinfo').
+1758305168: Client auto-E1B331AD-F658-84E3-8D51-0ADFC159B38A disconnected.
+1758305228: New connection from 172.18.0.1:35308 on port 1883.
+1758305228: New client connected from 172.18.0.1:35308 as mqtt-explorer-1e9e517d (p2, c1, k60, u'ipinfo').
+1758306546: Client php-mqtt-worker closed its connection.
+1758306546: mosquitto version 2.0.22 terminating
+1758306546: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1758306602: mosquitto version 2.0.22 starting
+1758306602: Config loaded from /mosquitto/config/mosquitto.conf.
+1758306602: Warning: File /mosquitto/config/passwd has world readable permissions. Future versions will refuse to load this file.
+To fix this, use `chmod 0700 /mosquitto/config/passwd`.
+1758306602: Opening ipv4 listen socket on port 1883.
+1758306602: Opening ipv6 listen socket on port 1883.
+1758306602: mosquitto version 2.0.22 running
+1758306602: New connection from 172.18.0.1:33106 on port 1883.
+1758306602: New client connected from 172.18.0.1:33106 as mqtt-explorer-1e9e517d (p2, c1, k60, u'ipinfo').
+1758306605: New connection from 172.18.0.8:59946 on port 1883.
+1758306605: New client connected from 172.18.0.8:59946 as auto-62F82D33-3A60-E7FF-265B-C95ABF09179E (p2, c1, k60, u'ipinfo').
+1758306605: Client auto-62F82D33-3A60-E7FF-265B-C95ABF09179E disconnected.
+1758306605: New connection from 172.18.0.8:59954 on port 1883.
+1758306605: New client connected from 172.18.0.8:59954 as auto-ED22DAAA-EB59-F211-37AC-CCA22510B989 (p2, c1, k60, u'ipinfo').
+1758306605: Client auto-ED22DAAA-EB59-F211-37AC-CCA22510B989 disconnected.
+1758306605: New connection from 172.18.0.8:59958 on port 1883.
+1758306605: New client connected from 172.18.0.8:59958 as auto-CAA10A78-B1F7-3CCF-06DD-28021738BF18 (p2, c1, k60, u'ipinfo').
+1758306605: Client auto-CAA10A78-B1F7-3CCF-06DD-28021738BF18 disconnected.
+1758306605: New connection from 172.18.0.8:59960 on port 1883.
+1758306605: New client connected from 172.18.0.8:59960 as auto-AE1A02C9-CEA2-8B3C-3323-E7D9314E7593 (p2, c1, k60, u'ipinfo').
+1758306605: Client auto-AE1A02C9-CEA2-8B3C-3323-E7D9314E7593 disconnected.
+1758306605: New connection from 172.18.0.8:59976 on port 1883.
+1758306605: New client connected from 172.18.0.8:59976 as auto-D451260B-A3EA-BC27-C046-80606A7D42CE (p2, c1, k60, u'ipinfo').
+1758306605: Client auto-D451260B-A3EA-BC27-C046-80606A7D42CE disconnected.
+1758306644: mosquitto version 2.0.22 terminating
+1758306644: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1758306838: mosquitto version 2.0.22 starting
+1758306838: Config loaded from /mosquitto/config/mosquitto.conf.
+1758306838: Warning: File /mosquitto/config/passwd has world readable permissions. Future versions will refuse to load this file.
+To fix this, use `chmod 0700 /mosquitto/config/passwd`.
+1758306838: Opening ipv4 listen socket on port 1883.
+1758306838: Opening ipv6 listen socket on port 1883.
+1758306838: mosquitto version 2.0.22 running
+1758306839: New connection from 172.18.0.1:57248 on port 1883.
+1758306839: New client connected from 172.18.0.1:57248 as mqtt-explorer-1e9e517d (p2, c1, k60, u'ipinfo').
+1758306841: New connection from 172.18.0.7:47096 on port 1883.
+1758306841: New client connected from 172.18.0.7:47096 as auto-8B413663-8FA1-FF87-A0A8-C1E6465535E0 (p2, c1, k60, u'ipinfo').
+1758306841: Client auto-8B413663-8FA1-FF87-A0A8-C1E6465535E0 disconnected.
+1758306841: New connection from 172.18.0.7:47112 on port 1883.
+1758306841: New client connected from 172.18.0.7:47112 as auto-8F107727-6F06-D365-0F5F-96432105CB0A (p2, c1, k60, u'ipinfo').
+1758306841: Client auto-8F107727-6F06-D365-0F5F-96432105CB0A disconnected.
+1758306841: New connection from 172.18.0.7:47128 on port 1883.
+1758306841: New client connected from 172.18.0.7:47128 as auto-EED3A5D7-43CD-4484-FA47-8B4674B98730 (p2, c1, k60, u'ipinfo').
+1758306841: Client auto-EED3A5D7-43CD-4484-FA47-8B4674B98730 disconnected.
+1758306841: New connection from 172.18.0.7:47138 on port 1883.
+1758306841: New client connected from 172.18.0.7:47138 as auto-328CDDAD-ACC8-3814-642C-B58AE0C6CD03 (p2, c1, k60, u'ipinfo').
+1758306841: Client auto-328CDDAD-ACC8-3814-642C-B58AE0C6CD03 disconnected.
+1758306841: New connection from 172.18.0.7:47152 on port 1883.
+1758306841: New client connected from 172.18.0.7:47152 as auto-F5E5DF06-C7EE-3FBB-CF4C-7756F8F99531 (p2, c1, k60, u'ipinfo').
+1758306841: Client auto-F5E5DF06-C7EE-3FBB-CF4C-7756F8F99531 disconnected.
+1758306876: mosquitto version 2.0.22 terminating
+1758306876: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1758307408: mosquitto version 2.0.22 starting
+1758307408: Config loaded from /mosquitto/config/mosquitto.conf.
+1758307408: Warning: File /mosquitto/config/passwd has world readable permissions. Future versions will refuse to load this file.
+To fix this, use `chmod 0700 /mosquitto/config/passwd`.
+1758307408: Opening ipv4 listen socket on port 1883.
+1758307408: Opening ipv6 listen socket on port 1883.
+1758307408: mosquitto version 2.0.22 running
+1758307409: New connection from 172.18.0.1:32870 on port 1883.
+1758307409: New client connected from 172.18.0.1:32870 as mqtt-explorer-1e9e517d (p2, c1, k60, u'ipinfo').
+1758307410: New connection from 172.18.0.6:52932 on port 1883.
+1758307410: New client connected from 172.18.0.6:52932 as auto-3415D574-BD9F-D35C-A422-73B3A1B5986B (p2, c1, k60, u'ipinfo').
+1758307410: Client auto-3415D574-BD9F-D35C-A422-73B3A1B5986B disconnected.
+1758307410: New connection from 172.18.0.6:52942 on port 1883.
+1758307410: New client connected from 172.18.0.6:52942 as auto-C748C328-2F2B-A4C4-2E52-14C35A805C52 (p2, c1, k60, u'ipinfo').
+1758307410: Client auto-C748C328-2F2B-A4C4-2E52-14C35A805C52 disconnected.
+1758307410: New connection from 172.18.0.6:52948 on port 1883.
+1758307410: New client connected from 172.18.0.6:52948 as auto-304C9D8D-DC14-7EFC-1A86-E5C642738883 (p2, c1, k60, u'ipinfo').
+1758307410: Client auto-304C9D8D-DC14-7EFC-1A86-E5C642738883 disconnected.
+1758307410: New connection from 172.18.0.6:52960 on port 1883.
+1758307410: New client connected from 172.18.0.6:52960 as auto-3A2C3639-292C-4BAA-A164-A75F7DD0B5C0 (p2, c1, k60, u'ipinfo').
+1758307410: Client auto-3A2C3639-292C-4BAA-A164-A75F7DD0B5C0 disconnected.
+1758307410: New connection from 172.18.0.6:52966 on port 1883.
+1758307410: New client connected from 172.18.0.6:52966 as auto-E4FEF9A5-C634-0EE8-D3AF-7B7C5D7F4860 (p2, c1, k60, u'ipinfo').
+1758307410: Client auto-E4FEF9A5-C634-0EE8-D3AF-7B7C5D7F4860 disconnected.
+1758307411: New connection from 172.18.0.8:40772 on port 1883.
+1758307411: New client connected from 172.18.0.8:40772 as php-mqtt-worker (p1, c1, k60, u'ipinfo').
+1758309033: Client php-mqtt-worker closed its connection.
+1758309033: mosquitto version 2.0.22 terminating
+1758309033: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1758309052: mosquitto version 2.0.22 starting
+1758309052: Config loaded from /mosquitto/config/mosquitto.conf.
+1758309052: Warning: File /mosquitto/config/passwd has world readable permissions. Future versions will refuse to load this file.
+To fix this, use `chmod 0700 /mosquitto/config/passwd`.
+1758309052: Opening ipv4 listen socket on port 1883.
+1758309052: Opening ipv6 listen socket on port 1883.
+1758309052: mosquitto version 2.0.22 running
+1758309052: New connection from 172.18.0.1:42498 on port 1883.
+1758309052: New client connected from 172.18.0.1:42498 as mqtt-explorer-1e9e517d (p2, c1, k60, u'ipinfo').
+1758309054: New connection from 172.18.0.7:51664 on port 1883.
+1758309054: New client connected from 172.18.0.7:51664 as auto-7B32C12E-BFA1-69E5-EC31-D3810D9D4AA9 (p2, c1, k60, u'ipinfo').
+1758309054: Client auto-7B32C12E-BFA1-69E5-EC31-D3810D9D4AA9 disconnected.
+1758309054: New connection from 172.18.0.7:51670 on port 1883.
+1758309054: New client connected from 172.18.0.7:51670 as auto-69196164-40FA-9FE4-52C4-84F8E32D5151 (p2, c1, k60, u'ipinfo').
+1758309054: Client auto-69196164-40FA-9FE4-52C4-84F8E32D5151 disconnected.
+1758309054: New connection from 172.18.0.7:51678 on port 1883.
+1758309054: New client connected from 172.18.0.7:51678 as auto-938F10BC-637E-3755-AB68-C4D5FBF27AAD (p2, c1, k60, u'ipinfo').
+1758309054: Client auto-938F10BC-637E-3755-AB68-C4D5FBF27AAD disconnected.
+1758309054: New connection from 172.18.0.7:51680 on port 1883.
+1758309054: New client connected from 172.18.0.7:51680 as auto-90649D93-148C-FB2C-B941-536D4C8ED6CF (p2, c1, k60, u'ipinfo').
+1758309054: Client auto-90649D93-148C-FB2C-B941-536D4C8ED6CF disconnected.
+1758309054: New connection from 172.18.0.7:51686 on port 1883.
+1758309054: New client connected from 172.18.0.7:51686 as auto-D6B7EB85-DD85-FD4F-B843-354A6BE23211 (p2, c1, k60, u'ipinfo').
+1758309054: Client auto-D6B7EB85-DD85-FD4F-B843-354A6BE23211 disconnected.
+1758309054: New connection from 172.18.0.8:37298 on port 1883.
+1758309054: New client connected from 172.18.0.8:37298 as php-mqtt-worker (p1, c1, k60, u'ipinfo').
+1758309182: Client php-mqtt-worker closed its connection.
+1758309183: mosquitto version 2.0.22 terminating
+1758309183: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1758309189: mosquitto version 2.0.22 starting
+1758309189: Config loaded from /mosquitto/config/mosquitto.conf.
+1758309189: Warning: File /mosquitto/config/passwd has world readable permissions. Future versions will refuse to load this file.
+To fix this, use `chmod 0700 /mosquitto/config/passwd`.
+1758309189: Opening ipv4 listen socket on port 1883.
+1758309189: Opening ipv6 listen socket on port 1883.
+1758309189: mosquitto version 2.0.22 running
+1758309189: New connection from 172.18.0.1:42894 on port 1883.
+1758309189: New client connected from 172.18.0.1:42894 as mqtt-explorer-1e9e517d (p2, c1, k60, u'ipinfo').
+1758309190: New connection from 172.18.0.8:47472 on port 1883.
+1758309190: New client connected from 172.18.0.8:47472 as php-mqtt-worker (p1, c1, k60, u'ipinfo').
+1758309191: New connection from 172.18.0.7:34672 on port 1883.
+1758309191: New client connected from 172.18.0.7:34672 as auto-D8B9712A-1D54-B6DC-2A88-69A801BB0505 (p2, c1, k60, u'ipinfo').
+1758309191: Client auto-D8B9712A-1D54-B6DC-2A88-69A801BB0505 disconnected.
+1758309191: New connection from 172.18.0.7:34688 on port 1883.
+1758309191: New client connected from 172.18.0.7:34688 as auto-8E70F1E7-85B2-5892-089F-12E886408E99 (p2, c1, k60, u'ipinfo').
+1758309191: Client auto-8E70F1E7-85B2-5892-089F-12E886408E99 disconnected.
+1758309191: New connection from 172.18.0.7:34698 on port 1883.
+1758309191: New client connected from 172.18.0.7:34698 as auto-4C7A5574-311E-9FBF-021E-B7ABEE539BC3 (p2, c1, k60, u'ipinfo').
+1758309191: Client auto-4C7A5574-311E-9FBF-021E-B7ABEE539BC3 disconnected.
+1758309191: New connection from 172.18.0.7:34712 on port 1883.
+1758309191: New client connected from 172.18.0.7:34712 as auto-E07B77C6-255C-7FD5-DF33-B9664827C63E (p2, c1, k60, u'ipinfo').
+1758309191: Client auto-E07B77C6-255C-7FD5-DF33-B9664827C63E disconnected.
+1758309191: New connection from 172.18.0.7:34718 on port 1883.
+1758309191: New client connected from 172.18.0.7:34718 as auto-BA4FDDF0-CDA5-E090-7D73-A5EE8167BCDB (p2, c1, k60, u'ipinfo').
+1758309191: Client auto-BA4FDDF0-CDA5-E090-7D73-A5EE8167BCDB disconnected.
+1758310989: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1758312790: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1758314591: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1758316391: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1758318192: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1758319075: New connection from 172.18.0.1:39042 on port 1883.
+1758319075: New client connected from 172.18.0.1:39042 as bc-esp32 (p2, c1, k15, u'ipinfo').
+1758319562: Client bc-esp32 has exceeded timeout, disconnecting.
+1758319572: New connection from 172.18.0.1:47252 on port 1883.
+1758319572: New client connected from 172.18.0.1:47252 as bc-esp32 (p2, c1, k15, u'ipinfo').
+1758319733: New connection from 172.18.0.1:41700 on port 1883.
+1758319733: Client bc-esp32 already connected, closing old connection.
+1758319733: New client connected from 172.18.0.1:41700 as bc-esp32 (p2, c1, k15, u'ipinfo').
+1758319761: New connection from 172.18.0.1:57408 on port 1883.
+1758319761: Client bc-esp32 already connected, closing old connection.
+1758319761: New client connected from 172.18.0.1:57408 as bc-esp32 (p2, c1, k15, u'ipinfo').
+1758319993: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1758320000: Client bc-esp32 has exceeded timeout, disconnecting.
+1758320011: New connection from 172.18.0.1:51918 on port 1883.
+1758320011: New client connected from 172.18.0.1:51918 as bc-esp32 (p2, c1, k15, u'ipinfo').
+1758320038: New connection from 172.18.0.1:42760 on port 1883.
+1758320038: Client bc-esp32 already connected, closing old connection.
+1758320038: New client connected from 172.18.0.1:42760 as bc-esp32 (p2, c1, k15, u'ipinfo').
+1758320210: New connection from 172.18.0.1:49200 on port 1883.
+1758320210: Client bc-esp32 already connected, closing old connection.
+1758320210: New client connected from 172.18.0.1:49200 as bc-esp32 (p2, c1, k15, u'ipinfo').
+1758320553: Client bc-esp32 has exceeded timeout, disconnecting.
+1758320564: New connection from 172.18.0.1:37440 on port 1883.
+1758320564: New client connected from 172.18.0.1:37440 as bc-esp32 (p2, c1, k15, u'ipinfo').
+1758320588: New connection from 172.18.0.1:35166 on port 1883.
+1758320588: Client bc-esp32 already connected, closing old connection.
+1758320588: New client connected from 172.18.0.1:35166 as bc-esp32 (p2, c1, k15, u'ipinfo').
+1758320715: Client bc-esp32 has exceeded timeout, disconnecting.
+1758320719: New connection from 172.18.0.1:49508 on port 1883.
+1758320719: New client connected from 172.18.0.1:49508 as bc-esp32 (p2, c1, k15, u'ipinfo').
+1758320938: Client bc-esp32 has exceeded timeout, disconnecting.
+1758321722: Client php-mqtt-worker closed its connection.
+1758321722: mosquitto version 2.0.22 terminating
+1758321722: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1758395044: mosquitto version 2.0.22 starting
+1758395044: Config loaded from /mosquitto/config/mosquitto.conf.
+1758395044: Warning: File /mosquitto/config/passwd has world readable permissions. Future versions will refuse to load this file.
+To fix this, use `chmod 0700 /mosquitto/config/passwd`.
+1758395044: Opening ipv4 listen socket on port 1883.
+1758395044: Opening ipv6 listen socket on port 1883.
+1758395044: mosquitto version 2.0.22 running
+1758395046: New connection from 172.18.0.7:58938 on port 1883.
+1758395046: New client connected from 172.18.0.7:58938 as php-mqtt-worker (p1, c1, k60, u'ipinfo').
+1758395046: New connection from 172.18.0.6:33072 on port 1883.
+1758395046: New client connected from 172.18.0.6:33072 as auto-D3251596-330D-A950-9949-C6881DF1855A (p2, c1, k60, u'ipinfo').
+1758395046: Client auto-D3251596-330D-A950-9949-C6881DF1855A disconnected.
+1758395046: New connection from 172.18.0.6:33088 on port 1883.
+1758395046: New client connected from 172.18.0.6:33088 as auto-E226D535-6186-6C5C-F346-8100D35E1360 (p2, c1, k60, u'ipinfo').
+1758395046: Client auto-E226D535-6186-6C5C-F346-8100D35E1360 disconnected.
+1758395046: New connection from 172.18.0.6:33098 on port 1883.
+1758395046: New client connected from 172.18.0.6:33098 as auto-F4B613A4-6645-48DD-EA3E-64D0CB12631B (p2, c1, k60, u'ipinfo').
+1758395046: Client auto-F4B613A4-6645-48DD-EA3E-64D0CB12631B disconnected.
+1758395046: New connection from 172.18.0.6:33102 on port 1883.
+1758395046: New client connected from 172.18.0.6:33102 as auto-173CFCF3-1D5C-C8DA-D30B-35DFBD1F8586 (p2, c1, k60, u'ipinfo').
+1758395046: Client auto-173CFCF3-1D5C-C8DA-D30B-35DFBD1F8586 disconnected.
+1758395046: New connection from 172.18.0.6:33118 on port 1883.
+1758395046: New client connected from 172.18.0.6:33118 as auto-086C65B7-1ECB-DA2A-B1C4-AD6E03E3222A (p2, c1, k60, u'ipinfo').
+1758395046: Client auto-086C65B7-1ECB-DA2A-B1C4-AD6E03E3222A disconnected.
+1758396140: New connection from 172.18.0.1:46518 on port 1883.
+1758396140: New client connected from 172.18.0.1:46518 as mqtt-explorer-1e9e517d (p2, c1, k60, u'ipinfo').
+1758396844: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1758396895: mosquitto version 2.0.22 starting
+1758396895: Config loaded from /mosquitto/config/mosquitto.conf.
+1758396895: Warning: File /mosquitto/config/passwd has world readable permissions. Future versions will refuse to load this file.
+To fix this, use `chmod 0700 /mosquitto/config/passwd`.
+1758396895: Opening ipv4 listen socket on port 1883.
+1758396895: Opening ipv6 listen socket on port 1883.
+1758396895: mosquitto version 2.0.22 running
+1758396896: New connection from 172.18.0.1:36392 on port 1883.
+1758396896: New client connected from 172.18.0.1:36392 as mqtt-explorer-1e9e517d (p2, c1, k60, u'ipinfo').
+1758396897: New connection from 172.18.0.3:59018 on port 1883.
+1758396897: New client connected from 172.18.0.3:59018 as php-mqtt-worker (p1, c1, k60, u'ipinfo').
+1758396999: Client php-mqtt-worker closed its connection.
+1758397002: New connection from 172.18.0.3:39282 on port 1883.
+1758397002: New client connected from 172.18.0.3:39282 as php-mqtt-worker (p1, c1, k60, u'ipinfo').
+1758397104: Client php-mqtt-worker closed its connection.
+1758397118: New connection from 172.18.0.8:40896 on port 1883.
+1758397118: New client connected from 172.18.0.8:40896 as php-mqtt-worker (p1, c1, k60, u'ipinfo').
+1758397120: New connection from 172.18.0.3:40940 on port 1883.
+1758397120: New client connected from 172.18.0.3:40940 as auto-814AAF0F-64EC-B40A-D73E-42CFDD43FD31 (p2, c1, k60, u'ipinfo').
+1758397120: Client auto-814AAF0F-64EC-B40A-D73E-42CFDD43FD31 disconnected.
+1758397120: New connection from 172.18.0.3:40952 on port 1883.
+1758397120: New client connected from 172.18.0.3:40952 as auto-7A7511F6-7E4D-8806-092F-527735F2A2AC (p2, c1, k60, u'ipinfo').
+1758397120: Client auto-7A7511F6-7E4D-8806-092F-527735F2A2AC disconnected.
+1758397120: New connection from 172.18.0.3:40958 on port 1883.
+1758397120: New client connected from 172.18.0.3:40958 as auto-3D3C02F9-AA71-0E9A-3637-EF82A8BEF0D2 (p2, c1, k60, u'ipinfo').
+1758397120: Client auto-3D3C02F9-AA71-0E9A-3637-EF82A8BEF0D2 disconnected.
+1758397120: New connection from 172.18.0.3:40974 on port 1883.
+1758397120: New client connected from 172.18.0.3:40974 as auto-B9158CD0-345C-0603-3BE3-4F953E58F227 (p2, c1, k60, u'ipinfo').
+1758397120: Client auto-B9158CD0-345C-0603-3BE3-4F953E58F227 disconnected.
+1758397120: New connection from 172.18.0.3:40986 on port 1883.
+1758397120: New client connected from 172.18.0.3:40986 as auto-2ECF6FB0-E478-B969-55A0-17BBF9E77B46 (p2, c1, k60, u'ipinfo').
+1758397120: Client auto-2ECF6FB0-E478-B969-55A0-17BBF9E77B46 disconnected.
+1758397341: Client php-mqtt-worker closed its connection.
+1758397342: mosquitto version 2.0.22 terminating
+1758397342: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1758397347: mosquitto version 2.0.22 starting
+1758397347: Config loaded from /mosquitto/config/mosquitto.conf.
+1758397347: Warning: File /mosquitto/config/passwd has world readable permissions. Future versions will refuse to load this file.
+To fix this, use `chmod 0700 /mosquitto/config/passwd`.
+1758397347: Opening ipv4 listen socket on port 1883.
+1758397347: Opening ipv6 listen socket on port 1883.
+1758397347: mosquitto version 2.0.22 running
+1758397348: New connection from 172.18.0.1:47028 on port 1883.
+1758397348: New client connected from 172.18.0.1:47028 as mqtt-explorer-1e9e517d (p2, c1, k60, u'ipinfo').
+1758397349: New connection from 172.18.0.8:57314 on port 1883.
+1758397349: New client connected from 172.18.0.8:57314 as php-mqtt-worker (p1, c1, k60, u'ipinfo').
+1758397349: New connection from 172.18.0.6:35928 on port 1883.
+1758397349: New client connected from 172.18.0.6:35928 as auto-0794EB35-147D-E67F-698A-F61D6FD43B1A (p2, c1, k60, u'ipinfo').
+1758397349: Client auto-0794EB35-147D-E67F-698A-F61D6FD43B1A disconnected.
+1758397349: New connection from 172.18.0.6:35938 on port 1883.
+1758397349: New client connected from 172.18.0.6:35938 as auto-AEBF864B-C94E-4BCD-8629-A42FDC24FB78 (p2, c1, k60, u'ipinfo').
+1758397349: Client auto-AEBF864B-C94E-4BCD-8629-A42FDC24FB78 disconnected.
+1758397349: New connection from 172.18.0.6:35940 on port 1883.
+1758397349: New client connected from 172.18.0.6:35940 as auto-658D1066-F667-1A2C-932F-988C5098A313 (p2, c1, k60, u'ipinfo').
+1758397349: Client auto-658D1066-F667-1A2C-932F-988C5098A313 disconnected.
+1758397349: New connection from 172.18.0.6:35944 on port 1883.
+1758397349: New client connected from 172.18.0.6:35944 as auto-63B5EF3E-B9EE-7B83-F9A1-6881B99A6B58 (p2, c1, k60, u'ipinfo').
+1758397349: Client auto-63B5EF3E-B9EE-7B83-F9A1-6881B99A6B58 disconnected.
+1758397349: New connection from 172.18.0.6:35954 on port 1883.
+1758397349: New client connected from 172.18.0.6:35954 as auto-F8FBA470-060A-0BA0-CD94-D3CB5EB867E5 (p2, c1, k60, u'ipinfo').
+1758397349: Client auto-F8FBA470-060A-0BA0-CD94-D3CB5EB867E5 disconnected.
+1758397444: Client php-mqtt-worker closed its connection.
+1758397444: New connection from 172.18.0.6:43666 on port 1883.
+1758397444: New client connected from 172.18.0.6:43666 as php-mqtt-worker (p1, c1, k60, u'ipinfo').
+1758397486: Client php-mqtt-worker closed its connection.
+1758397486: mosquitto version 2.0.22 terminating
+1758397486: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1758397494: mosquitto version 2.0.22 starting
+1758397494: Config loaded from /mosquitto/config/mosquitto.conf.
+1758397494: Warning: File /mosquitto/config/passwd has world readable permissions. Future versions will refuse to load this file.
+To fix this, use `chmod 0700 /mosquitto/config/passwd`.
+1758397494: Opening ipv4 listen socket on port 1883.
+1758397494: Opening ipv6 listen socket on port 1883.
+1758397494: mosquitto version 2.0.22 running
+1758397495: New connection from 172.18.0.1:42218 on port 1883.
+1758397495: New client connected from 172.18.0.1:42218 as mqtt-explorer-1e9e517d (p2, c1, k60, u'ipinfo').
+1758397496: New connection from 172.18.0.8:58632 on port 1883.
+1758397496: New client connected from 172.18.0.8:58632 as php-mqtt-worker (p1, c1, k60, u'ipinfo').
+1758397497: New connection from 172.18.0.6:36788 on port 1883.
+1758397497: New client connected from 172.18.0.6:36788 as auto-F415FAEF-9B18-6E41-21A3-2FB568C99CDB (p2, c1, k60, u'ipinfo').
+1758397497: Client auto-F415FAEF-9B18-6E41-21A3-2FB568C99CDB disconnected.
+1758397497: New connection from 172.18.0.6:36790 on port 1883.
+1758397497: New client connected from 172.18.0.6:36790 as auto-1D03665D-1F5F-BCCC-CE02-E80D9675C625 (p2, c1, k60, u'ipinfo').
+1758397497: Client auto-1D03665D-1F5F-BCCC-CE02-E80D9675C625 disconnected.
+1758397497: New connection from 172.18.0.6:36794 on port 1883.
+1758397497: New client connected from 172.18.0.6:36794 as auto-072B5FA2-1762-5567-5833-D47CCD5B57E5 (p2, c1, k60, u'ipinfo').
+1758397497: Client auto-072B5FA2-1762-5567-5833-D47CCD5B57E5 disconnected.
+1758397497: New connection from 172.18.0.6:36804 on port 1883.
+1758397497: New client connected from 172.18.0.6:36804 as auto-2D402834-4B5F-AB1B-B09B-5A72FAF44479 (p2, c1, k60, u'ipinfo').
+1758397497: Client auto-2D402834-4B5F-AB1B-B09B-5A72FAF44479 disconnected.
+1758397497: New connection from 172.18.0.6:36810 on port 1883.
+1758397497: New client connected from 172.18.0.6:36810 as auto-C388BBFC-2D88-2797-CBAE-308B263D2B70 (p2, c1, k60, u'ipinfo').
+1758397497: Client auto-C388BBFC-2D88-2797-CBAE-308B263D2B70 disconnected.
+1758397542: Client php-mqtt-worker closed its connection.
+1758397542: New connection from 172.18.0.6:38272 on port 1883.
+1758397542: New client connected from 172.18.0.6:38272 as php-mqtt-worker (p1, c1, k60, u'ipinfo').
+1758397609: Client php-mqtt-worker closed its connection.
+1758397610: New connection from 172.18.0.6:37114 on port 1883.
+1758397610: New client connected from 172.18.0.6:37114 as php-mqtt-worker (p1, c1, k60, u'ipinfo').
+1758397750: Client php-mqtt-worker closed its connection.
+1758397750: New connection from 172.18.0.6:46254 on port 1883.
+1758397750: New client connected from 172.18.0.6:46254 as php-mqtt-worker (p1, c1, k60, u'ipinfo').
+1758398443: Client php-mqtt-worker closed its connection.
+1758398443: New connection from 172.18.0.6:50762 on port 1883.
+1758398443: New client connected from 172.18.0.6:50762 as php-mqtt-worker (p1, c1, k60, u'ipinfo').
+1758398497: Client php-mqtt-worker closed its connection.
+1758398497: New connection from 172.18.0.6:56942 on port 1883.
+1758398497: New client connected from 172.18.0.6:56942 as php-mqtt-worker (p1, c1, k60, u'ipinfo').
+1758398796: Client php-mqtt-worker closed its connection.
+1758398796: New connection from 172.18.0.6:46832 on port 1883.
+1758398796: New client connected from 172.18.0.6:46832 as php-mqtt-worker (p1, c1, k60, u'ipinfo').
+1758399295: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1758399554: Client php-mqtt-worker closed its connection.
+1758399554: New connection from 172.18.0.6:60350 on port 1883.
+1758399554: New client connected from 172.18.0.6:60350 as php-mqtt-worker (p1, c1, k60, u'ipinfo').
+1758400993: Client php-mqtt-worker closed its connection.
+1758400994: mosquitto version 2.0.22 terminating
+1758400994: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1758400999: mosquitto version 2.0.22 starting
+1758400999: Config loaded from /mosquitto/config/mosquitto.conf.
+1758400999: Warning: File /mosquitto/config/passwd has world readable permissions. Future versions will refuse to load this file.
+To fix this, use `chmod 0700 /mosquitto/config/passwd`.
+1758400999: Opening ipv4 listen socket on port 1883.
+1758400999: Opening ipv6 listen socket on port 1883.
+1758400999: mosquitto version 2.0.22 running
+1758401000: New connection from 172.18.0.1:55056 on port 1883.
+1758401000: New client connected from 172.18.0.1:55056 as mqtt-explorer-1e9e517d (p2, c1, k60, u'ipinfo').
+1758401000: New connection from 172.18.0.8:33596 on port 1883.
+1758401000: New client connected from 172.18.0.8:33596 as php-mqtt-worker (p1, c1, k60, u'ipinfo').
+1758401001: New connection from 172.18.0.7:53684 on port 1883.
+1758401001: New client connected from 172.18.0.7:53684 as auto-5DDF15C8-FD60-102C-3BF5-4F8FC16BF84C (p2, c1, k60, u'ipinfo').
+1758401001: Client auto-5DDF15C8-FD60-102C-3BF5-4F8FC16BF84C disconnected.
+1758401001: New connection from 172.18.0.7:53694 on port 1883.
+1758401001: New client connected from 172.18.0.7:53694 as auto-ED813861-5DAD-5D96-C0F6-18BC417B5187 (p2, c1, k60, u'ipinfo').
+1758401001: Client auto-ED813861-5DAD-5D96-C0F6-18BC417B5187 disconnected.
+1758401001: New connection from 172.18.0.7:53704 on port 1883.
+1758401001: New client connected from 172.18.0.7:53704 as auto-78432F3A-1D26-7760-BB3C-73338A9A7992 (p2, c1, k60, u'ipinfo').
+1758401001: Client auto-78432F3A-1D26-7760-BB3C-73338A9A7992 disconnected.
+1758401001: New connection from 172.18.0.7:53712 on port 1883.
+1758401001: New client connected from 172.18.0.7:53712 as auto-08430A20-E986-8BF5-1F3A-C3F39D233ECE (p2, c1, k60, u'ipinfo').
+1758401001: Client auto-08430A20-E986-8BF5-1F3A-C3F39D233ECE disconnected.
+1758401001: New connection from 172.18.0.7:53722 on port 1883.
+1758401001: New client connected from 172.18.0.7:53722 as auto-C0294996-EB43-44CC-DBE7-C2DA8F3F8682 (p2, c1, k60, u'ipinfo').
+1758401001: Client auto-C0294996-EB43-44CC-DBE7-C2DA8F3F8682 disconnected.
+1758401001: New connection from 172.18.0.7:53724 on port 1883.
+1758401001: New client connected from 172.18.0.7:53724 as auto-F0AA8033-7C8C-A232-E118-0BC1D6563E68 (p2, c1, k60, u'ipinfo').
+1758401001: Client auto-F0AA8033-7C8C-A232-E118-0BC1D6563E68 disconnected.
+1758401592: Client php-mqtt-worker closed its connection.
+1758401592: New connection from 172.18.0.7:49072 on port 1883.
+1758401592: New client connected from 172.18.0.7:49072 as php-mqtt-worker (p1, c1, k60, u'ipinfo').
+1758402544: Client php-mqtt-worker closed its connection.
+1758402544: New connection from 172.18.0.7:49994 on port 1883.
+1758402544: New client connected from 172.18.0.7:49994 as php-mqtt-worker (p1, c1, k60, u'ipinfo').
+1758402799: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1758404600: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1758404962: Client php-mqtt-worker closed its connection.
+1758404962: mosquitto version 2.0.22 terminating
+1758404962: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1758404981: mosquitto version 2.0.22 starting
+1758404981: Config loaded from /mosquitto/config/mosquitto.conf.
+1758404981: Warning: File /mosquitto/config/passwd has world readable permissions. Future versions will refuse to load this file.
+To fix this, use `chmod 0700 /mosquitto/config/passwd`.
+1758404981: Opening ipv4 listen socket on port 1883.
+1758404981: Opening ipv6 listen socket on port 1883.
+1758404981: mosquitto version 2.0.22 running
+1758404982: New connection from 172.18.0.1:51134 on port 1883.
+1758404982: New client connected from 172.18.0.1:51134 as mqtt-explorer-1e9e517d (p2, c1, k60, u'ipinfo').
+1758404983: New connection from 172.18.0.7:43182 on port 1883.
+1758404983: New client connected from 172.18.0.7:43182 as php-mqtt-worker (p1, c1, k60, u'ipinfo').
+1758404983: Client php-mqtt-worker closed its connection.
+1758404984: New connection from 172.18.0.7:43196 on port 1883.
+1758404984: New client connected from 172.18.0.7:43196 as php-mqtt-worker (p1, c1, k60, u'ipinfo').
+1758404984: Client php-mqtt-worker closed its connection.
+1758404984: New connection from 172.18.0.8:38092 on port 1883.
+1758404984: New client connected from 172.18.0.8:38092 as auto-8AD35908-CB80-55CB-CE36-6523FD5A5316 (p2, c1, k60, u'ipinfo').
+1758404984: Client auto-8AD35908-CB80-55CB-CE36-6523FD5A5316 disconnected.
+1758404984: New connection from 172.18.0.8:38094 on port 1883.
+1758404984: New client connected from 172.18.0.8:38094 as auto-8C1D615B-BB05-5ED0-17D3-42AFD62440C7 (p2, c1, k60, u'ipinfo').
+1758404984: Client auto-8C1D615B-BB05-5ED0-17D3-42AFD62440C7 disconnected.
+1758404984: New connection from 172.18.0.8:38104 on port 1883.
+1758404984: New client connected from 172.18.0.8:38104 as auto-6579D41D-D7EA-8403-58FE-B11461C3EDF0 (p2, c1, k60, u'ipinfo').
+1758404984: Client auto-6579D41D-D7EA-8403-58FE-B11461C3EDF0 disconnected.
+1758404984: New connection from 172.18.0.8:38106 on port 1883.
+1758404984: New client connected from 172.18.0.8:38106 as auto-424677CB-14D2-37B6-D094-5074A987ED46 (p2, c1, k60, u'ipinfo').
+1758404984: Client auto-424677CB-14D2-37B6-D094-5074A987ED46 disconnected.
+1758404984: New connection from 172.18.0.8:38112 on port 1883.
+1758404984: New client connected from 172.18.0.8:38112 as auto-F4015744-74D1-5509-2A20-89491C1FC3E9 (p2, c1, k60, u'ipinfo').
+1758404984: Client auto-F4015744-74D1-5509-2A20-89491C1FC3E9 disconnected.
+1758404984: New connection from 172.18.0.8:38118 on port 1883.
+1758404984: New client connected from 172.18.0.8:38118 as auto-688B0822-48A5-8C41-D0BA-F12417DE6663 (p2, c1, k60, u'ipinfo').
+1758404984: Client auto-688B0822-48A5-8C41-D0BA-F12417DE6663 disconnected.
+1758404985: New connection from 172.18.0.7:43202 on port 1883.
+1758404985: New client connected from 172.18.0.7:43202 as php-mqtt-worker (p1, c1, k60, u'ipinfo').
+1758404985: Client php-mqtt-worker closed its connection.
+1758404987: New connection from 172.18.0.7:43212 on port 1883.
+1758404987: New client connected from 172.18.0.7:43212 as php-mqtt-worker (p1, c1, k60, u'ipinfo').
+1758404987: Client php-mqtt-worker closed its connection.
+1758404990: New connection from 172.18.0.7:42282 on port 1883.
+1758404990: New client connected from 172.18.0.7:42282 as php-mqtt-worker (p1, c1, k60, u'ipinfo').
+1758404990: Client php-mqtt-worker closed its connection.
+1758404997: New connection from 172.18.0.7:42288 on port 1883.
+1758404997: New client connected from 172.18.0.7:42288 as php-mqtt-worker (p1, c1, k60, u'ipinfo').
+1758404997: Client php-mqtt-worker closed its connection.
+1758404999: New connection from 172.18.0.4:34870 on port 1883.
+1758404999: New client connected from 172.18.0.4:34870 as rest-api (p1, c1, k10, u'ipinfo').
+1758405000: Client rest-api disconnected.
+1758405010: New connection from 172.18.0.7:45052 on port 1883.
+1758405010: New client connected from 172.18.0.7:45052 as php-mqtt-worker (p1, c1, k60, u'ipinfo').
+1758405010: Client php-mqtt-worker closed its connection.
+1758405036: New connection from 172.18.0.7:58102 on port 1883.
+1758405036: New client connected from 172.18.0.7:58102 as php-mqtt-worker (p1, c1, k60, u'ipinfo').
+1758405036: Client php-mqtt-worker closed its connection.
+1758405087: New connection from 172.18.0.7:60954 on port 1883.
+1758405087: New client connected from 172.18.0.7:60954 as php-mqtt-worker (p1, c1, k60, u'ipinfo').
+1758405087: Client php-mqtt-worker closed its connection.
+1758405108: mosquitto version 2.0.22 terminating
+1758405108: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1758405272: mosquitto version 2.0.22 starting
+1758405272: Config loaded from /mosquitto/config/mosquitto.conf.
+1758405272: Warning: File /mosquitto/config/passwd has world readable permissions. Future versions will refuse to load this file.
+To fix this, use `chmod 0700 /mosquitto/config/passwd`.
+1758405272: Opening ipv4 listen socket on port 1883.
+1758405272: Opening ipv6 listen socket on port 1883.
+1758405272: mosquitto version 2.0.22 running
+1758405273: New connection from 172.18.0.1:33006 on port 1883.
+1758405273: New client connected from 172.18.0.1:33006 as mqtt-explorer-1e9e517d (p2, c1, k60, u'ipinfo').
+1758405274: New connection from 172.18.0.8:48186 on port 1883.
+1758405274: New client connected from 172.18.0.8:48186 as php-mqtt-worker (p1, c1, k60, u'ipinfo').
+1758405274: Client php-mqtt-worker closed its connection.
+1758405274: New connection from 172.18.0.8:48194 on port 1883.
+1758405274: New client connected from 172.18.0.8:48194 as php-mqtt-worker (p1, c1, k60, u'ipinfo').
+1758405274: Client php-mqtt-worker disconnected due to out of memory.
+1758405274: New connection from 172.18.0.7:33750 on port 1883.
+1758405274: New client connected from 172.18.0.7:33750 as auto-6FBA7252-074C-F2F9-1935-8EF2A33096A7 (p2, c1, k60, u'ipinfo').
+1758405274: Client auto-6FBA7252-074C-F2F9-1935-8EF2A33096A7 disconnected.
+1758405274: New connection from 172.18.0.7:33756 on port 1883.
+1758405274: New client connected from 172.18.0.7:33756 as auto-ADD29F4D-6A9D-7F6C-2383-DE330DBB42BB (p2, c1, k60, u'ipinfo').
+1758405274: Client auto-ADD29F4D-6A9D-7F6C-2383-DE330DBB42BB disconnected.
+1758405274: New connection from 172.18.0.7:33770 on port 1883.
+1758405274: New client connected from 172.18.0.7:33770 as auto-AA331A23-55ED-6C8F-DD7D-8CBE7DB15CD7 (p2, c1, k60, u'ipinfo').
+1758405274: Client auto-AA331A23-55ED-6C8F-DD7D-8CBE7DB15CD7 disconnected.
+1758405274: New connection from 172.18.0.7:33782 on port 1883.
+1758405274: New client connected from 172.18.0.7:33782 as auto-886D05FF-8A14-A01C-3D61-18D5EA12A3A5 (p2, c1, k60, u'ipinfo').
+1758405274: Client auto-886D05FF-8A14-A01C-3D61-18D5EA12A3A5 disconnected.
+1758405274: New connection from 172.18.0.7:33792 on port 1883.
+1758405274: New client connected from 172.18.0.7:33792 as auto-EB894FB8-F26E-5EB6-FC0F-95E5A7D04C83 (p2, c1, k60, u'ipinfo').
+1758405274: Client auto-EB894FB8-F26E-5EB6-FC0F-95E5A7D04C83 disconnected.
+1758405274: New connection from 172.18.0.7:33804 on port 1883.
+1758405274: New client connected from 172.18.0.7:33804 as auto-208726FA-9498-5CBB-D67B-698A382486CD (p2, c1, k60, u'ipinfo').
+1758405274: Client auto-208726FA-9498-5CBB-D67B-698A382486CD disconnected.
+1758405275: New connection from 172.18.0.7:33814 on port 1883.
+1758405275: New client connected from 172.18.0.7:33814 as php-mqtt-worker (p1, c1, k60, u'ipinfo').
+1758405275: Client php-mqtt-worker closed its connection.
+1758405277: New connection from 172.18.0.7:33826 on port 1883.
+1758405277: New client connected from 172.18.0.7:33826 as php-mqtt-worker (p1, c1, k60, u'ipinfo').
+1758405277: Client php-mqtt-worker closed its connection.
+1758405281: New connection from 172.18.0.7:60954 on port 1883.
+1758405281: New client connected from 172.18.0.7:60954 as php-mqtt-worker (p1, c1, k60, u'ipinfo').
+1758405281: Client php-mqtt-worker closed its connection.
+1758405287: New connection from 172.18.0.7:60960 on port 1883.
+1758405287: New client connected from 172.18.0.7:60960 as php-mqtt-worker (p1, c1, k60, u'ipinfo').
+1758405287: Client php-mqtt-worker closed its connection.
+1758405300: New connection from 172.18.0.7:40860 on port 1883.
+1758405300: New client connected from 172.18.0.7:40860 as php-mqtt-worker (p1, c1, k60, u'ipinfo').
+1758405300: Client php-mqtt-worker closed its connection.
+1758405326: New connection from 172.18.0.7:41024 on port 1883.
+1758405326: New client connected from 172.18.0.7:41024 as php-mqtt-worker (p1, c1, k60, u'ipinfo').
+1758405326: Client php-mqtt-worker closed its connection.
+1758405378: New connection from 172.18.0.7:57892 on port 1883.
+1758405378: New client connected from 172.18.0.7:57892 as php-mqtt-worker (p1, c1, k60, u'ipinfo').
+1758405378: Client php-mqtt-worker closed its connection.
+1758405425: mosquitto version 2.0.22 terminating
+1758405425: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1758405556: mosquitto version 2.0.22 starting
+1758405556: Config loaded from /mosquitto/config/mosquitto.conf.
+1758405556: Warning: File /mosquitto/config/passwd has world readable permissions. Future versions will refuse to load this file.
+To fix this, use `chmod 0700 /mosquitto/config/passwd`.
+1758405556: Opening ipv4 listen socket on port 1883.
+1758405556: Opening ipv6 listen socket on port 1883.
+1758405556: mosquitto version 2.0.22 running
+1758405557: New connection from 172.18.0.1:40772 on port 1883.
+1758405557: New client connected from 172.18.0.1:40772 as mqtt-explorer-1e9e517d (p2, c1, k60, u'ipinfo').
+1758405558: New connection from 172.18.0.8:36222 on port 1883.
+1758405558: New client connected from 172.18.0.8:36222 as php-mqtt-worker (p1, c1, k60, u'ipinfo').
+1758405558: Client php-mqtt-worker closed its connection.
+1758405559: New connection from 172.18.0.8:36232 on port 1883.
+1758405559: New client connected from 172.18.0.8:36232 as php-mqtt-worker (p1, c1, k60, u'ipinfo').
+1758405559: Client php-mqtt-worker closed its connection.
+1758405559: New connection from 172.18.0.6:48538 on port 1883.
+1758405559: New client connected from 172.18.0.6:48538 as auto-E18A289C-3176-F990-01AF-E060E636FF23 (p2, c1, k60, u'ipinfo').
+1758405559: Client auto-E18A289C-3176-F990-01AF-E060E636FF23 disconnected.
+1758405559: New connection from 172.18.0.6:48540 on port 1883.
+1758405559: New client connected from 172.18.0.6:48540 as auto-02A8642F-4716-0D13-5739-CFB5A14238AC (p2, c1, k60, u'ipinfo').
+1758405559: Client auto-02A8642F-4716-0D13-5739-CFB5A14238AC disconnected.
+1758405559: New connection from 172.18.0.6:48554 on port 1883.
+1758405559: New client connected from 172.18.0.6:48554 as auto-52355495-3189-3DE3-211E-C9584C53EFE9 (p2, c1, k60, u'ipinfo').
+1758405559: Client auto-52355495-3189-3DE3-211E-C9584C53EFE9 disconnected.
+1758405559: New connection from 172.18.0.6:48570 on port 1883.
+1758405559: New client connected from 172.18.0.6:48570 as auto-5BB842BC-E1C4-023B-97D0-365A5C3925C0 (p2, c1, k60, u'ipinfo').
+1758405559: Client auto-5BB842BC-E1C4-023B-97D0-365A5C3925C0 disconnected.
+1758405559: New connection from 172.18.0.6:48576 on port 1883.
+1758405559: New client connected from 172.18.0.6:48576 as auto-453D4C97-6FB8-E537-6EEB-180A863050A3 (p2, c1, k60, u'ipinfo').
+1758405559: Client auto-453D4C97-6FB8-E537-6EEB-180A863050A3 disconnected.
+1758405559: New connection from 172.18.0.6:48582 on port 1883.
+1758405559: New client connected from 172.18.0.6:48582 as auto-F392A920-7A4E-6BC6-5332-81C5303BDD05 (p2, c1, k60, u'ipinfo').
+1758405559: Client auto-F392A920-7A4E-6BC6-5332-81C5303BDD05 disconnected.
+1758405560: New connection from 172.18.0.6:48586 on port 1883.
+1758405560: New client connected from 172.18.0.6:48586 as php-mqtt-worker (p1, c1, k60, u'ipinfo').
+1758405560: Client php-mqtt-worker closed its connection.
+1758405562: New connection from 172.18.0.6:48596 on port 1883.
+1758405562: New client connected from 172.18.0.6:48596 as php-mqtt-worker (p1, c1, k60, u'ipinfo').
+1758405562: Client php-mqtt-worker closed its connection.
+1758405565: New connection from 172.18.0.6:48606 on port 1883.
+1758405565: New client connected from 172.18.0.6:48606 as php-mqtt-worker (p1, c1, k60, u'ipinfo').
+1758405565: Client php-mqtt-worker closed its connection.
+1758405572: New connection from 172.18.0.6:35630 on port 1883.
+1758405572: New client connected from 172.18.0.6:35630 as php-mqtt-worker (p1, c1, k60, u'ipinfo').
+1758405572: Client php-mqtt-worker closed its connection.
+1758405585: New connection from 172.18.0.6:51450 on port 1883.
+1758405585: New client connected from 172.18.0.6:51450 as php-mqtt-worker (p1, c1, k60, u'ipinfo').
+1758405585: Client php-mqtt-worker closed its connection.
+1758405611: New connection from 172.18.0.6:56424 on port 1883.
+1758405611: New client connected from 172.18.0.6:56424 as php-mqtt-worker (p1, c1, k60, u'ipinfo').
+1758405611: Client php-mqtt-worker closed its connection.
+1758405662: New connection from 172.18.0.6:60276 on port 1883.
+1758405662: New client connected from 172.18.0.6:60276 as php-mqtt-worker (p1, c1, k60, u'ipinfo').
+1758405662: Client php-mqtt-worker closed its connection.
+1758405723: New connection from 172.18.0.6:55910 on port 1883.
+1758405723: New client connected from 172.18.0.6:55910 as php-mqtt-worker (p1, c1, k60, u'ipinfo').
+1758405723: Client php-mqtt-worker closed its connection.
+1758405783: New connection from 172.18.0.6:35152 on port 1883.
+1758405783: New client connected from 172.18.0.6:35152 as php-mqtt-worker (p1, c1, k60, u'ipinfo').
+1758405783: Client php-mqtt-worker closed its connection.
+1758405843: New connection from 172.18.0.6:54108 on port 1883.
+1758405843: New client connected from 172.18.0.6:54108 as php-mqtt-worker (p1, c1, k60, u'ipinfo').
+1758405843: Client php-mqtt-worker closed its connection.
+1758405903: New connection from 172.18.0.6:60050 on port 1883.
+1758405903: New client connected from 172.18.0.6:60050 as php-mqtt-worker (p1, c1, k60, u'ipinfo').
+1758405903: Client php-mqtt-worker closed its connection.
+1758405964: New connection from 172.18.0.6:45862 on port 1883.
+1758405964: New client connected from 172.18.0.6:45862 as php-mqtt-worker (p1, c1, k60, u'ipinfo').
+1758405964: Client php-mqtt-worker closed its connection.
+1758406024: New connection from 172.18.0.6:37164 on port 1883.
+1758406024: New client connected from 172.18.0.6:37164 as php-mqtt-worker (p1, c1, k60, u'ipinfo').
+1758406094: Client php-mqtt-worker closed its connection.
+1758406095: New connection from 172.18.0.6:41502 on port 1883.
+1758406095: New client connected from 172.18.0.6:41502 as php-mqtt-worker (p1, c1, k60, u'ipinfo').
+1758406265: Client php-mqtt-worker closed its connection.
+1758406265: mosquitto version 2.0.22 terminating
+1758406265: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1758406269: mosquitto version 2.0.22 starting
+1758406269: Config loaded from /mosquitto/config/mosquitto.conf.
+1758406269: Warning: File /mosquitto/config/passwd has world readable permissions. Future versions will refuse to load this file.
+To fix this, use `chmod 0700 /mosquitto/config/passwd`.
+1758406269: Opening ipv4 listen socket on port 1883.
+1758406269: Opening ipv6 listen socket on port 1883.
+1758406269: mosquitto version 2.0.22 running
+1758406270: New connection from 172.18.0.1:41040 on port 1883.
+1758406270: New client connected from 172.18.0.1:41040 as mqtt-explorer-1e9e517d (p2, c1, k60, u'ipinfo').
+1758406271: New connection from 172.18.0.8:53852 on port 1883.
+1758406271: New client connected from 172.18.0.8:53852 as php-mqtt-worker (p1, c1, k60, u'ipinfo').
+1758406272: New connection from 172.18.0.6:52050 on port 1883.
+1758406272: New client connected from 172.18.0.6:52050 as auto-BA4E5BD2-3AFC-7213-57BF-E9B4ED5EE8D1 (p2, c1, k60, u'ipinfo').
+1758406272: Client auto-BA4E5BD2-3AFC-7213-57BF-E9B4ED5EE8D1 disconnected.
+1758406272: New connection from 172.18.0.6:52054 on port 1883.
+1758406272: New client connected from 172.18.0.6:52054 as auto-A127DD06-42B4-D8EA-187E-741A4E91CBE1 (p2, c1, k60, u'ipinfo').
+1758406272: Client auto-A127DD06-42B4-D8EA-187E-741A4E91CBE1 disconnected.
+1758406272: New connection from 172.18.0.6:52068 on port 1883.
+1758406272: New client connected from 172.18.0.6:52068 as auto-C6B63BCC-7B6E-916D-2E93-A8EC2CB5D795 (p2, c1, k60, u'ipinfo').
+1758406272: Client auto-C6B63BCC-7B6E-916D-2E93-A8EC2CB5D795 disconnected.
+1758406272: New connection from 172.18.0.6:52070 on port 1883.
+1758406272: New client connected from 172.18.0.6:52070 as auto-8A769D76-8AF3-7970-3BB5-A0926FFEC076 (p2, c1, k60, u'ipinfo').
+1758406272: Client auto-8A769D76-8AF3-7970-3BB5-A0926FFEC076 disconnected.
+1758406272: New connection from 172.18.0.6:52084 on port 1883.
+1758406272: New client connected from 172.18.0.6:52084 as auto-7D4FC56B-8886-0B30-AAAE-635858F0089A (p2, c1, k60, u'ipinfo').
+1758406272: Client auto-7D4FC56B-8886-0B30-AAAE-635858F0089A disconnected.
+1758406272: New connection from 172.18.0.6:52100 on port 1883.
+1758406272: New client connected from 172.18.0.6:52100 as auto-343EBBFD-9892-621C-B892-0BEA98494AC4 (p2, c1, k60, u'ipinfo').
+1758406272: Client auto-343EBBFD-9892-621C-B892-0BEA98494AC4 disconnected.
+1758406643: Client php-mqtt-worker closed its connection.
+1758406644: New connection from 172.18.0.6:47056 on port 1883.
+1758406644: New client connected from 172.18.0.6:47056 as php-mqtt-worker (p1, c1, k60, u'ipinfo').
+1758408070: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1758408843: Client php-mqtt-worker closed its connection.
+1758408843: New connection from 172.18.0.6:59504 on port 1883.
+1758408843: New client connected from 172.18.0.6:59504 as php-mqtt-worker (p1, c1, k60, u'ipinfo').
+1758408843: Client php-mqtt-worker closed its connection.
+1758408844: New connection from 172.18.0.6:59510 on port 1883.
+1758408844: New client connected from 172.18.0.6:59510 as php-mqtt-worker (p1, c1, k60, u'ipinfo').
+1758408844: Client php-mqtt-worker closed its connection.
+1758408844: New connection from 172.18.0.6:59512 on port 1883.
+1758408844: New client connected from 172.18.0.6:59512 as php-mqtt-worker (p1, c1, k60, u'ipinfo').
+1758408844: Client php-mqtt-worker closed its connection.
+1758408845: New connection from 172.18.0.6:59514 on port 1883.
+1758408845: New client connected from 172.18.0.6:59514 as php-mqtt-worker (p1, c1, k60, u'ipinfo').
+1758408845: Client php-mqtt-worker closed its connection.
+1758408846: New connection from 172.18.0.6:59516 on port 1883.
+1758408846: New client connected from 172.18.0.6:59516 as php-mqtt-worker (p1, c1, k60, u'ipinfo').
+1758408846: Client php-mqtt-worker closed its connection.
+1758408848: New connection from 172.18.0.6:59518 on port 1883.
+1758408848: New client connected from 172.18.0.6:59518 as php-mqtt-worker (p1, c1, k60, u'ipinfo').
+1758408848: Client php-mqtt-worker closed its connection.
+1758408851: New connection from 172.18.0.6:58836 on port 1883.
+1758408851: New client connected from 172.18.0.6:58836 as php-mqtt-worker (p1, c1, k60, u'ipinfo').
+1758408851: Client php-mqtt-worker closed its connection.
+1758408858: New connection from 172.18.0.6:58838 on port 1883.
+1758408858: New client connected from 172.18.0.6:58838 as php-mqtt-worker (p1, c1, k60, u'ipinfo').
+1758408858: Client php-mqtt-worker closed its connection.
+1758408871: New connection from 172.18.0.6:43966 on port 1883.
+1758408871: New client connected from 172.18.0.6:43966 as php-mqtt-worker (p1, c1, k60, u'ipinfo').
+1758408871: Client php-mqtt-worker closed its connection.
+1758408897: New connection from 172.18.0.6:53570 on port 1883.
+1758408897: New client connected from 172.18.0.6:53570 as php-mqtt-worker (p1, c1, k60, u'ipinfo').
+1758408897: Client php-mqtt-worker closed its connection.
+1758408940: New connection from 172.18.0.6:46732 on port 1883.
+1758408940: New client connected from 172.18.0.6:46732 as php-mqtt-worker (p1, c1, k60, u'ipinfo').
+1758408940: Client php-mqtt-worker closed its connection.
+1758408941: New connection from 172.18.0.6:46738 on port 1883.
+1758408941: New client connected from 172.18.0.6:46738 as php-mqtt-worker (p1, c1, k60, u'ipinfo').
+1758408941: Client php-mqtt-worker closed its connection.
+1758408941: New connection from 172.18.0.6:46746 on port 1883.
+1758408941: New client connected from 172.18.0.6:46746 as php-mqtt-worker (p1, c1, k60, u'ipinfo').
+1758408941: Client php-mqtt-worker closed its connection.
+1758408942: New connection from 172.18.0.6:46754 on port 1883.
+1758408942: New client connected from 172.18.0.6:46754 as php-mqtt-worker (p1, c1, k60, u'ipinfo').
+1758408942: Client php-mqtt-worker closed its connection.
+1758408943: New connection from 172.18.0.6:46760 on port 1883.
+1758408943: New client connected from 172.18.0.6:46760 as php-mqtt-worker (p1, c1, k60, u'ipinfo').
+1758408943: Client php-mqtt-worker closed its connection.
+1758408945: New connection from 172.18.0.6:46768 on port 1883.
+1758408945: New client connected from 172.18.0.6:46768 as php-mqtt-worker (p1, c1, k60, u'ipinfo').
+1758408945: Client php-mqtt-worker closed its connection.
+1758408948: New connection from 172.18.0.6:46778 on port 1883.
+1758408948: New client connected from 172.18.0.6:46778 as php-mqtt-worker (p1, c1, k60, u'ipinfo').
+1758408948: Client php-mqtt-worker closed its connection.
+1758408969: New connection from 172.18.0.6:49376 on port 1883.
+1758408969: New client connected from 172.18.0.6:49376 as auto-17AEEA25-E3CE-8EA3-0874-B444799B2652 (p2, c1, k60, u'ipinfo').
+1758408969: Client auto-17AEEA25-E3CE-8EA3-0874-B444799B2652 disconnected.
+1758408969: New connection from 172.18.0.6:49378 on port 1883.
+1758408969: New client connected from 172.18.0.6:49378 as auto-0410CE3F-DE3A-9D2D-B2CB-EE399F718BEE (p2, c1, k60, u'ipinfo').
+1758408969: Client auto-0410CE3F-DE3A-9D2D-B2CB-EE399F718BEE disconnected.
+1758408969: New connection from 172.18.0.6:49388 on port 1883.
+1758408969: New client connected from 172.18.0.6:49388 as auto-23EABAC0-2E0A-B502-9D9C-7C2597D3AD61 (p2, c1, k60, u'ipinfo').
+1758408969: Client auto-23EABAC0-2E0A-B502-9D9C-7C2597D3AD61 disconnected.
+1758408969: New connection from 172.18.0.6:49398 on port 1883.
+1758408969: New client connected from 172.18.0.6:49398 as auto-B414AAD0-A5BA-EBDA-A8E5-5FFD65E02304 (p2, c1, k60, u'ipinfo').
+1758408969: Client auto-B414AAD0-A5BA-EBDA-A8E5-5FFD65E02304 disconnected.
+1758408969: New connection from 172.18.0.6:49400 on port 1883.
+1758408969: New client connected from 172.18.0.6:49400 as auto-C5D00321-B858-7F82-26D1-1D2850AE65BC (p2, c1, k60, u'ipinfo').
+1758408969: Client auto-C5D00321-B858-7F82-26D1-1D2850AE65BC disconnected.
+1758408969: New connection from 172.18.0.6:49414 on port 1883.
+1758408969: New client connected from 172.18.0.6:49414 as auto-30F05173-851C-DE44-F47A-E8C2EDAC0E9F (p2, c1, k60, u'ipinfo').
+1758408969: Client auto-30F05173-851C-DE44-F47A-E8C2EDAC0E9F disconnected.
+1758408979: New connection from 172.18.0.6:38274 on port 1883.
+1758408979: New client connected from 172.18.0.6:38274 as auto-C08B14B2-7F15-39A1-0D94-0B52A96B3DC8 (p2, c1, k60, u'ipinfo').
+1758408979: Client auto-C08B14B2-7F15-39A1-0D94-0B52A96B3DC8 disconnected.
+1758408979: New connection from 172.18.0.6:38282 on port 1883.
+1758408979: New client connected from 172.18.0.6:38282 as auto-DC3CBA3A-1EC4-DEB5-BAA5-9F143CEF9C2E (p2, c1, k60, u'ipinfo').
+1758408979: Client auto-DC3CBA3A-1EC4-DEB5-BAA5-9F143CEF9C2E disconnected.
+1758408979: New connection from 172.18.0.6:38296 on port 1883.
+1758408979: New client connected from 172.18.0.6:38296 as auto-634B7D71-0A9C-7431-4FCA-30999BD4EB57 (p2, c1, k60, u'ipinfo').
+1758408979: Client auto-634B7D71-0A9C-7431-4FCA-30999BD4EB57 disconnected.
+1758408979: New connection from 172.18.0.6:38304 on port 1883.
+1758408979: New client connected from 172.18.0.6:38304 as auto-3ECE7D91-9DFB-C4AA-BAA9-7EF87EE9A043 (p2, c1, k60, u'ipinfo').
+1758408979: Client auto-3ECE7D91-9DFB-C4AA-BAA9-7EF87EE9A043 disconnected.
+1758408979: New connection from 172.18.0.6:38318 on port 1883.
+1758408979: New client connected from 172.18.0.6:38318 as auto-353F60B6-B6FA-5F7C-3436-ED3D5F946CE2 (p2, c1, k60, u'ipinfo').
+1758408979: Client auto-353F60B6-B6FA-5F7C-3436-ED3D5F946CE2 disconnected.
+1758408979: New connection from 172.18.0.6:38326 on port 1883.
+1758408979: New client connected from 172.18.0.6:38326 as auto-34A42A4D-175A-E184-085D-0226E78217E2 (p2, c1, k60, u'ipinfo').
+1758408979: Client auto-34A42A4D-175A-E184-085D-0226E78217E2 disconnected.
+1758409019: mosquitto version 2.0.22 terminating
+1758409019: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1758409024: mosquitto version 2.0.22 starting
+1758409024: Config loaded from /mosquitto/config/mosquitto.conf.
+1758409024: Warning: File /mosquitto/config/passwd has world readable permissions. Future versions will refuse to load this file.
+To fix this, use `chmod 0700 /mosquitto/config/passwd`.
+1758409024: Opening ipv4 listen socket on port 1883.
+1758409024: Opening ipv6 listen socket on port 1883.
+1758409024: mosquitto version 2.0.22 running
+1758409025: New connection from 172.18.0.1:53128 on port 1883.
+1758409025: New client connected from 172.18.0.1:53128 as mqtt-explorer-1e9e517d (p2, c1, k60, u'ipinfo').
+1758409026: New connection from 172.18.0.8:53526 on port 1883.
+1758409026: New client connected from 172.18.0.8:53526 as php-mqtt-worker (p1, c1, k60, u'ipinfo').
+1758409027: New connection from 172.18.0.7:37626 on port 1883.
+1758409027: New client connected from 172.18.0.7:37626 as auto-7A8145AA-AC63-8538-900D-2862263F9CC5 (p2, c1, k60, u'ipinfo').
+1758409027: Client auto-7A8145AA-AC63-8538-900D-2862263F9CC5 disconnected.
+1758409027: New connection from 172.18.0.7:37632 on port 1883.
+1758409027: New client connected from 172.18.0.7:37632 as auto-B919850C-5D9B-F533-840D-20CC72A72F79 (p2, c1, k60, u'ipinfo').
+1758409027: Client auto-B919850C-5D9B-F533-840D-20CC72A72F79 disconnected.
+1758409027: New connection from 172.18.0.7:37636 on port 1883.
+1758409027: New client connected from 172.18.0.7:37636 as auto-D0C93535-A153-5FA0-A02C-4A4A3FEE14B1 (p2, c1, k60, u'ipinfo').
+1758409027: Client auto-D0C93535-A153-5FA0-A02C-4A4A3FEE14B1 disconnected.
+1758409027: New connection from 172.18.0.7:37640 on port 1883.
+1758409027: New client connected from 172.18.0.7:37640 as auto-CE1EBE6E-1638-52CB-6443-F08B4982B2C2 (p2, c1, k60, u'ipinfo').
+1758409027: Client auto-CE1EBE6E-1638-52CB-6443-F08B4982B2C2 disconnected.
+1758409027: New connection from 172.18.0.7:37654 on port 1883.
+1758409027: New client connected from 172.18.0.7:37654 as auto-ABC23949-5721-CCDA-968B-FA923C7B4C5A (p2, c1, k60, u'ipinfo').
+1758409027: Client auto-ABC23949-5721-CCDA-968B-FA923C7B4C5A disconnected.
+1758409027: New connection from 172.18.0.7:37670 on port 1883.
+1758409027: New client connected from 172.18.0.7:37670 as auto-D8BE25E6-3326-2D0A-E135-5B76F025D58D (p2, c1, k60, u'ipinfo').
+1758409027: Client auto-D8BE25E6-3326-2D0A-E135-5B76F025D58D disconnected.
+1758409165: Client php-mqtt-worker closed its connection.
+1758409166: New connection from 172.18.0.7:60970 on port 1883.
+1758409166: New client connected from 172.18.0.7:60970 as php-mqtt-worker (p1, c1, k60, u'ipinfo').
+1758409230: New connection from 172.18.0.3:55902 on port 1883.
+1758409230: New client connected from 172.18.0.3:55902 as rest-api (p1, c1, k10, u'ipinfo').
+1758409231: Client rest-api disconnected.
+1758409717: Client php-mqtt-worker closed its connection.
+1758409717: New connection from 172.18.0.7:41378 on port 1883.
+1758409717: New client connected from 172.18.0.7:41378 as php-mqtt-worker (p1, c1, k60, u'ipinfo').
+1758409764: Client php-mqtt-worker closed its connection.
+1758409764: New connection from 172.18.0.7:59558 on port 1883.
+1758409764: New client connected from 172.18.0.7:59558 as php-mqtt-worker (p1, c1, k60, u'ipinfo').
+1758410117: Client php-mqtt-worker closed its connection.
+1758410117: mosquitto version 2.0.22 terminating
+1758410117: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1758410123: mosquitto version 2.0.22 starting
+1758410123: Config loaded from /mosquitto/config/mosquitto.conf.
+1758410123: Warning: File /mosquitto/config/passwd has world readable permissions. Future versions will refuse to load this file.
+To fix this, use `chmod 0700 /mosquitto/config/passwd`.
+1758410123: Opening ipv4 listen socket on port 1883.
+1758410123: Opening ipv6 listen socket on port 1883.
+1758410123: mosquitto version 2.0.22 running
+1758410123: New connection from 172.18.0.1:44672 on port 1883.
+1758410123: New client connected from 172.18.0.1:44672 as mqtt-explorer-1e9e517d (p2, c1, k60, u'ipinfo').
+1758410124: New connection from 172.18.0.8:44816 on port 1883.
+1758410124: New client connected from 172.18.0.8:44816 as php-mqtt-worker (p1, c1, k60, u'ipinfo').
+1758410125: New connection from 172.18.0.7:35204 on port 1883.
+1758410125: New client connected from 172.18.0.7:35204 as auto-10BA07BE-2926-A691-F731-C30E30D6B949 (p2, c1, k60, u'ipinfo').
+1758410125: Client auto-10BA07BE-2926-A691-F731-C30E30D6B949 disconnected.
+1758410125: New connection from 172.18.0.7:35220 on port 1883.
+1758410125: New client connected from 172.18.0.7:35220 as auto-6429E2F9-E6B2-E362-79A7-53706D8331E0 (p2, c1, k60, u'ipinfo').
+1758410125: Client auto-6429E2F9-E6B2-E362-79A7-53706D8331E0 disconnected.
+1758410125: New connection from 172.18.0.7:35224 on port 1883.
+1758410125: New client connected from 172.18.0.7:35224 as auto-CC000382-112B-6BF9-18B7-2A68CEFCA832 (p2, c1, k60, u'ipinfo').
+1758410125: Client auto-CC000382-112B-6BF9-18B7-2A68CEFCA832 disconnected.
+1758410125: New connection from 172.18.0.7:35238 on port 1883.
+1758410125: New client connected from 172.18.0.7:35238 as auto-46CFBE13-8F49-97A0-3798-B8E0B4645405 (p2, c1, k60, u'ipinfo').
+1758410125: Client auto-46CFBE13-8F49-97A0-3798-B8E0B4645405 disconnected.
+1758410125: New connection from 172.18.0.7:35240 on port 1883.
+1758410125: New client connected from 172.18.0.7:35240 as auto-4733BD63-C061-44B2-DDC7-12F916A090F4 (p2, c1, k60, u'ipinfo').
+1758410125: Client auto-4733BD63-C061-44B2-DDC7-12F916A090F4 disconnected.
+1758410125: New connection from 172.18.0.7:35250 on port 1883.
+1758410125: New client connected from 172.18.0.7:35250 as auto-DAE5D188-7D9C-42EC-D0BB-2B9C7352D5A7 (p2, c1, k60, u'ipinfo').
+1758410125: Client auto-DAE5D188-7D9C-42EC-D0BB-2B9C7352D5A7 disconnected.
+1758411151: New connection from 172.18.0.4:47864 on port 1883.
+1758411151: New client connected from 172.18.0.4:47864 as rest-api (p1, c1, k10, u'ipinfo').
+1758411152: Client rest-api disconnected.
+1758411917: Client php-mqtt-worker closed its connection.
+1758411917: New connection from 172.18.0.7:41584 on port 1883.
+1758411917: New client connected from 172.18.0.7:41584 as php-mqtt-worker (p1, c1, k60, u'ipinfo').
+1758411923: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1758411974: Client php-mqtt-worker closed its connection.
+1758411974: New connection from 172.18.0.7:51340 on port 1883.
+1758411974: New client connected from 172.18.0.7:51340 as php-mqtt-worker (p1, c1, k60, u'ipinfo').
+1758412089: Client php-mqtt-worker closed its connection.
+1758412089: mosquitto version 2.0.22 terminating
+1758412089: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1758445891: mosquitto version 2.0.22 starting
+1758445891: Config loaded from /mosquitto/config/mosquitto.conf.
+1758445891: Warning: File /mosquitto/config/passwd has world readable permissions. Future versions will refuse to load this file.
+To fix this, use `chmod 0700 /mosquitto/config/passwd`.
+1758445891: Opening ipv4 listen socket on port 1883.
+1758445891: Opening ipv6 listen socket on port 1883.
+1758445891: mosquitto version 2.0.22 running
+1758445893: New connection from 172.18.0.8:34276 on port 1883.
+1758445893: New client connected from 172.18.0.8:34276 as php-mqtt-worker (p1, c1, k60, u'ipinfo').
+1758445893: New connection from 172.18.0.7:57260 on port 1883.
+1758445893: New client connected from 172.18.0.7:57260 as auto-007B4B17-A2E9-4018-C0D3-00F457230474 (p2, c1, k60, u'ipinfo').
+1758445893: Client auto-007B4B17-A2E9-4018-C0D3-00F457230474 disconnected.
+1758445893: New connection from 172.18.0.7:57272 on port 1883.
+1758445893: New client connected from 172.18.0.7:57272 as auto-0707D3C3-AD0D-5907-88EB-C137DA4533AB (p2, c1, k60, u'ipinfo').
+1758445893: Client auto-0707D3C3-AD0D-5907-88EB-C137DA4533AB disconnected.
+1758445893: New connection from 172.18.0.7:57282 on port 1883.
+1758445893: New client connected from 172.18.0.7:57282 as auto-6962D7D0-5E7D-AEF8-E87C-8F92297F1836 (p2, c1, k60, u'ipinfo').
+1758445893: Client auto-6962D7D0-5E7D-AEF8-E87C-8F92297F1836 disconnected.
+1758445893: New connection from 172.18.0.7:57284 on port 1883.
+1758445893: New client connected from 172.18.0.7:57284 as auto-9A1BF295-56AE-1E34-B7FB-781BD09E26E7 (p2, c1, k60, u'ipinfo').
+1758445893: Client auto-9A1BF295-56AE-1E34-B7FB-781BD09E26E7 disconnected.
+1758445893: New connection from 172.18.0.7:57288 on port 1883.
+1758445893: New client connected from 172.18.0.7:57288 as auto-DC7A0280-CBC2-637C-CBFB-F86ABF086100 (p2, c1, k60, u'ipinfo').
+1758445893: Client auto-DC7A0280-CBC2-637C-CBFB-F86ABF086100 disconnected.
+1758445893: New connection from 172.18.0.7:57300 on port 1883.
+1758445893: New client connected from 172.18.0.7:57300 as auto-6B725F1E-5211-DC30-77A8-10C1E0FF5880 (p2, c1, k60, u'ipinfo').
+1758445893: Client auto-6B725F1E-5211-DC30-77A8-10C1E0FF5880 disconnected.
+1758445991: Client php-mqtt-worker closed its connection.
+1758445991: mosquitto version 2.0.22 terminating
+1758445991: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1758446082: mosquitto version 2.0.22 starting
+1758446082: Config loaded from /mosquitto/config/mosquitto.conf.
+1758446082: Warning: File /mosquitto/config/passwd has world readable permissions. Future versions will refuse to load this file.
+To fix this, use `chmod 0700 /mosquitto/config/passwd`.
+1758446082: Opening ipv4 listen socket on port 1883.
+1758446082: Opening ipv6 listen socket on port 1883.
+1758446082: mosquitto version 2.0.22 running
+1758446084: New connection from 172.18.0.8:52622 on port 1883.
+1758446084: New client connected from 172.18.0.8:52622 as php-mqtt-worker (p1, c1, k60, u'ipinfo').
+1758446084: New connection from 172.18.0.6:44046 on port 1883.
+1758446084: New client connected from 172.18.0.6:44046 as auto-AE0C39DE-731F-80AB-6DB3-EBA913754D15 (p2, c1, k60, u'ipinfo').
+1758446084: Client auto-AE0C39DE-731F-80AB-6DB3-EBA913754D15 disconnected.
+1758446084: New connection from 172.18.0.6:44058 on port 1883.
+1758446084: New client connected from 172.18.0.6:44058 as auto-2D32CDAB-A082-C4C1-D34B-B04671BED75E (p2, c1, k60, u'ipinfo').
+1758446084: Client auto-2D32CDAB-A082-C4C1-D34B-B04671BED75E disconnected.
+1758446084: New connection from 172.18.0.6:44066 on port 1883.
+1758446084: New client connected from 172.18.0.6:44066 as auto-449BACDC-675C-47EC-65FD-87363594E015 (p2, c1, k60, u'ipinfo').
+1758446084: Client auto-449BACDC-675C-47EC-65FD-87363594E015 disconnected.
+1758446084: New connection from 172.18.0.6:44082 on port 1883.
+1758446084: New client connected from 172.18.0.6:44082 as auto-6EFA6C48-BA02-F0C5-504E-CE1F5CC872C9 (p2, c1, k60, u'ipinfo').
+1758446084: Client auto-6EFA6C48-BA02-F0C5-504E-CE1F5CC872C9 disconnected.
+1758446084: New connection from 172.18.0.6:44086 on port 1883.
+1758446084: New client connected from 172.18.0.6:44086 as auto-D395C6F2-6367-5BCA-2AFE-86925CAA49A8 (p2, c1, k60, u'ipinfo').
+1758446084: Client auto-D395C6F2-6367-5BCA-2AFE-86925CAA49A8 disconnected.
+1758446084: New connection from 172.18.0.6:44092 on port 1883.
+1758446084: New client connected from 172.18.0.6:44092 as auto-83F701F2-281A-3D5D-5E57-AE9E1FFBCFAB (p2, c1, k60, u'ipinfo').
+1758446084: Client auto-83F701F2-281A-3D5D-5E57-AE9E1FFBCFAB disconnected.
+1758446132: New connection from 172.18.0.1:44852 on port 1883.
+1758446132: New client connected from 172.18.0.1:44852 as mqtt-explorer-1e9e517d (p2, c1, k60, u'ipinfo').
+1758446293: New connection from 172.18.0.4:34804 on port 1883.
+1758446293: New client connected from 172.18.0.4:34804 as rest-api (p1, c1, k10, u'ipinfo').
+1758446294: Client rest-api disconnected.
+1758447872: Client php-mqtt-worker closed its connection.
+1758447872: mosquitto version 2.0.22 terminating
+1758447872: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1758447881: mosquitto version 2.0.22 starting
+1758447881: Config loaded from /mosquitto/config/mosquitto.conf.
+1758447881: Warning: File /mosquitto/config/passwd has world readable permissions. Future versions will refuse to load this file.
+To fix this, use `chmod 0700 /mosquitto/config/passwd`.
+1758447881: Opening ipv4 listen socket on port 1883.
+1758447881: Opening ipv6 listen socket on port 1883.
+1758447881: mosquitto version 2.0.22 running
+1758447881: New connection from 172.18.0.1:42492 on port 1883.
+1758447881: New client connected from 172.18.0.1:42492 as mqtt-explorer-1e9e517d (p2, c1, k60, u'ipinfo').
+1758447882: New connection from 172.18.0.7:54560 on port 1883.
+1758447882: New client connected from 172.18.0.7:54560 as php-mqtt-worker (p1, c1, k60, u'ipinfo').
+1758447882: Client php-mqtt-worker closed its connection.
+1758447883: New connection from 172.18.0.7:54572 on port 1883.
+1758447883: New client connected from 172.18.0.7:54572 as php-mqtt-worker (p1, c1, k60, u'ipinfo').
+1758447883: Client php-mqtt-worker closed its connection.
+1758447883: New connection from 172.18.0.6:59954 on port 1883.
+1758447883: New client connected from 172.18.0.6:59954 as auto-75606A88-E4A4-B9D3-FA0C-263BD02F8A49 (p2, c1, k60, u'ipinfo').
+1758447883: Client auto-75606A88-E4A4-B9D3-FA0C-263BD02F8A49 disconnected.
+1758447883: New connection from 172.18.0.6:59962 on port 1883.
+1758447883: New client connected from 172.18.0.6:59962 as auto-8976FE08-7881-B944-6608-AE3577B66EFA (p2, c1, k60, u'ipinfo').
+1758447883: Client auto-8976FE08-7881-B944-6608-AE3577B66EFA disconnected.
+1758447883: New connection from 172.18.0.6:59972 on port 1883.
+1758447883: New client connected from 172.18.0.6:59972 as auto-7F4924DE-0382-7761-B353-50D905630D7A (p2, c1, k60, u'ipinfo').
+1758447883: Client auto-7F4924DE-0382-7761-B353-50D905630D7A disconnected.
+1758447883: New connection from 172.18.0.6:59976 on port 1883.
+1758447883: New client connected from 172.18.0.6:59976 as auto-8BA2C1F8-7B74-6C19-EFCC-80547CB5647D (p2, c1, k60, u'ipinfo').
+1758447883: Client auto-8BA2C1F8-7B74-6C19-EFCC-80547CB5647D disconnected.
+1758447883: New connection from 172.18.0.6:59990 on port 1883.
+1758447883: New client connected from 172.18.0.6:59990 as auto-06FD40AA-8D37-D292-9CD8-5182427F375E (p2, c1, k60, u'ipinfo').
+1758447883: Client auto-06FD40AA-8D37-D292-9CD8-5182427F375E disconnected.
+1758447883: New connection from 172.18.0.6:59992 on port 1883.
+1758447883: New client connected from 172.18.0.6:59992 as auto-BF202ED5-9FA4-2E44-E471-C9CF7C643712 (p2, c1, k60, u'ipinfo').
+1758447883: Client auto-BF202ED5-9FA4-2E44-E471-C9CF7C643712 disconnected.
+1758447884: New connection from 172.18.0.6:60000 on port 1883.
+1758447884: New client connected from 172.18.0.6:60000 as php-mqtt-worker (p1, c1, k60, u'ipinfo').
+1758447884: Client php-mqtt-worker closed its connection.
+1758447886: New connection from 172.18.0.6:60008 on port 1883.
+1758447886: New client connected from 172.18.0.6:60008 as php-mqtt-worker (p1, c1, k60, u'ipinfo').
+1758447886: Client php-mqtt-worker closed its connection.
+1758447889: New connection from 172.18.0.6:43680 on port 1883.
+1758447889: New client connected from 172.18.0.6:43680 as php-mqtt-worker (p1, c1, k60, u'ipinfo').
+1758447889: Client php-mqtt-worker closed its connection.
+1758447896: New connection from 172.18.0.6:43682 on port 1883.
+1758447896: New client connected from 172.18.0.6:43682 as php-mqtt-worker (p1, c1, k60, u'ipinfo').
+1758447896: Client php-mqtt-worker closed its connection.
+1758447909: New connection from 172.18.0.6:49846 on port 1883.
+1758447909: New client connected from 172.18.0.6:49846 as php-mqtt-worker (p1, c1, k60, u'ipinfo').
+1758447909: Client php-mqtt-worker closed its connection.
+1758447921: mosquitto version 2.0.22 terminating
+1758447921: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1758447971: mosquitto version 2.0.22 starting
+1758447971: Config loaded from /mosquitto/config/mosquitto.conf.
+1758447971: Warning: File /mosquitto/config/passwd has world readable permissions. Future versions will refuse to load this file.
+To fix this, use `chmod 0700 /mosquitto/config/passwd`.
+1758447971: Opening ipv4 listen socket on port 1883.
+1758447971: Opening ipv6 listen socket on port 1883.
+1758447971: mosquitto version 2.0.22 running
+1758447971: New connection from 172.18.0.1:53052 on port 1883.
+1758447971: New client connected from 172.18.0.1:53052 as mqtt-explorer-1e9e517d (p2, c1, k60, u'ipinfo').
+1758447973: New connection from 172.18.0.7:41714 on port 1883.
+1758447973: New client connected from 172.18.0.7:41714 as php-mqtt-worker (p1, c1, k60, u'ipinfo').
+1758447973: New connection from 172.18.0.6:58000 on port 1883.
+1758447973: New client connected from 172.18.0.6:58000 as auto-D77E1D86-4BFD-F80A-1739-D710BBAF56A1 (p2, c1, k60, u'ipinfo').
+1758447973: Client auto-D77E1D86-4BFD-F80A-1739-D710BBAF56A1 disconnected.
+1758447973: New connection from 172.18.0.6:58016 on port 1883.
+1758447973: New client connected from 172.18.0.6:58016 as auto-20AE05BC-DE24-EF9D-44DD-A92FFE0C9CB2 (p2, c1, k60, u'ipinfo').
+1758447973: Client auto-20AE05BC-DE24-EF9D-44DD-A92FFE0C9CB2 disconnected.
+1758447973: New connection from 172.18.0.6:58024 on port 1883.
+1758447973: New client connected from 172.18.0.6:58024 as auto-F1F667C5-3DC7-4E4A-4549-25F056524BAF (p2, c1, k60, u'ipinfo').
+1758447973: Client auto-F1F667C5-3DC7-4E4A-4549-25F056524BAF disconnected.
+1758447973: New connection from 172.18.0.6:58030 on port 1883.
+1758447973: New client connected from 172.18.0.6:58030 as auto-B7CDFB8C-6E3F-926F-8BAE-F47808B4FD6C (p2, c1, k60, u'ipinfo').
+1758447973: Client auto-B7CDFB8C-6E3F-926F-8BAE-F47808B4FD6C disconnected.
+1758447973: New connection from 172.18.0.6:58040 on port 1883.
+1758447973: New client connected from 172.18.0.6:58040 as auto-497EE340-A452-B382-E642-B90FC5DB6173 (p2, c1, k60, u'ipinfo').
+1758447973: Client auto-497EE340-A452-B382-E642-B90FC5DB6173 disconnected.
+1758447973: New connection from 172.18.0.6:58054 on port 1883.
+1758447973: New client connected from 172.18.0.6:58054 as auto-E1E0CBB9-BAEA-C661-5229-89D69032A0FE (p2, c1, k60, u'ipinfo').
+1758447973: Client auto-E1E0CBB9-BAEA-C661-5229-89D69032A0FE disconnected.
+1758448225: Client php-mqtt-worker closed its connection.
+1758448225: mosquitto version 2.0.22 terminating
+1758448225: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1758448231: mosquitto version 2.0.22 starting
+1758448231: Config loaded from /mosquitto/config/mosquitto.conf.
+1758448231: Warning: File /mosquitto/config/passwd has world readable permissions. Future versions will refuse to load this file.
+To fix this, use `chmod 0700 /mosquitto/config/passwd`.
+1758448231: Opening ipv4 listen socket on port 1883.
+1758448231: Opening ipv6 listen socket on port 1883.
+1758448231: mosquitto version 2.0.22 running
+1758448231: New connection from 172.18.0.1:50906 on port 1883.
+1758448231: New client connected from 172.18.0.1:50906 as mqtt-explorer-1e9e517d (p2, c1, k60, u'ipinfo').
+1758448232: New connection from 172.18.0.8:44902 on port 1883.
+1758448232: New client connected from 172.18.0.8:44902 as php-mqtt-worker (p1, c1, k60, u'ipinfo').
+1758448233: New connection from 172.18.0.7:46436 on port 1883.
+1758448233: New client connected from 172.18.0.7:46436 as auto-12A7AC2E-B25A-CE65-9A8F-E370E2B3FC7A (p2, c1, k60, u'ipinfo').
+1758448233: Client auto-12A7AC2E-B25A-CE65-9A8F-E370E2B3FC7A disconnected.
+1758448233: New connection from 172.18.0.7:46450 on port 1883.
+1758448233: New client connected from 172.18.0.7:46450 as auto-A7AABDBB-B5DE-9244-E470-A4396D433C90 (p2, c1, k60, u'ipinfo').
+1758448233: Client auto-A7AABDBB-B5DE-9244-E470-A4396D433C90 disconnected.
+1758448233: New connection from 172.18.0.7:46458 on port 1883.
+1758448233: New client connected from 172.18.0.7:46458 as auto-03645FCF-2FC9-F88D-28B1-3EDB8F4CD1D5 (p2, c1, k60, u'ipinfo').
+1758448233: Client auto-03645FCF-2FC9-F88D-28B1-3EDB8F4CD1D5 disconnected.
+1758448233: New connection from 172.18.0.7:46466 on port 1883.
+1758448233: New client connected from 172.18.0.7:46466 as auto-25D819A4-0064-29E1-25D5-AECCB9C305C8 (p2, c1, k60, u'ipinfo').
+1758448233: Client auto-25D819A4-0064-29E1-25D5-AECCB9C305C8 disconnected.
+1758448233: New connection from 172.18.0.7:46478 on port 1883.
+1758448233: New client connected from 172.18.0.7:46478 as auto-197DE377-8DDC-BA81-8799-A09A6B3D01ED (p2, c1, k60, u'ipinfo').
+1758448233: Client auto-197DE377-8DDC-BA81-8799-A09A6B3D01ED disconnected.
+1758448233: New connection from 172.18.0.7:46480 on port 1883.
+1758448233: New client connected from 172.18.0.7:46480 as auto-E5939BD7-7FC2-BC86-01FB-590966CA753B (p2, c1, k60, u'ipinfo').
+1758448233: Client auto-E5939BD7-7FC2-BC86-01FB-590966CA753B disconnected.
+1758448296: New connection from 172.18.0.3:47644 on port 1883.
+1758448296: New client connected from 172.18.0.3:47644 as rest-api (p1, c1, k10, u'ipinfo').
+1758448297: Client rest-api disconnected.
+1758448490: Client php-mqtt-worker closed its connection.
+1758448490: mosquitto version 2.0.22 terminating
+1758448490: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1758448498: mosquitto version 2.0.22 starting
+1758448498: Config loaded from /mosquitto/config/mosquitto.conf.
+1758448498: Warning: File /mosquitto/config/passwd has world readable permissions. Future versions will refuse to load this file.
+To fix this, use `chmod 0700 /mosquitto/config/passwd`.
+1758448498: Opening ipv4 listen socket on port 1883.
+1758448498: Opening ipv6 listen socket on port 1883.
+1758448498: mosquitto version 2.0.22 running
+1758448498: New connection from 172.18.0.1:47118 on port 1883.
+1758448498: New client connected from 172.18.0.1:47118 as mqtt-explorer-1e9e517d (p2, c1, k60, u'ipinfo').
+1758448500: New connection from 172.18.0.8:48528 on port 1883.
+1758448500: New client connected from 172.18.0.8:48528 as php-mqtt-worker (p1, c1, k60, u'ipinfo').
+1758448500: New connection from 172.18.0.6:38980 on port 1883.
+1758448500: New client connected from 172.18.0.6:38980 as auto-4C86D0E3-BB9D-C188-5425-BA513C406D42 (p2, c1, k60, u'ipinfo').
+1758448500: Client auto-4C86D0E3-BB9D-C188-5425-BA513C406D42 disconnected.
+1758448500: New connection from 172.18.0.6:38988 on port 1883.
+1758448500: New client connected from 172.18.0.6:38988 as auto-3B041AB2-57B8-981A-404E-178E7093B188 (p2, c1, k60, u'ipinfo').
+1758448500: Client auto-3B041AB2-57B8-981A-404E-178E7093B188 disconnected.
+1758448500: New connection from 172.18.0.6:38992 on port 1883.
+1758448500: New client connected from 172.18.0.6:38992 as auto-182466F3-5D62-555D-F927-6D8351E8CA74 (p2, c1, k60, u'ipinfo').
+1758448500: Client auto-182466F3-5D62-555D-F927-6D8351E8CA74 disconnected.
+1758448500: New connection from 172.18.0.6:39002 on port 1883.
+1758448500: New client connected from 172.18.0.6:39002 as auto-1249BDD9-FDEC-028C-28C2-32D0CCFE915E (p2, c1, k60, u'ipinfo').
+1758448500: Client auto-1249BDD9-FDEC-028C-28C2-32D0CCFE915E disconnected.
+1758448500: New connection from 172.18.0.6:39012 on port 1883.
+1758448500: New client connected from 172.18.0.6:39012 as auto-D988B28A-EE88-37CF-2566-98B7010783E2 (p2, c1, k60, u'ipinfo').
+1758448500: Client auto-D988B28A-EE88-37CF-2566-98B7010783E2 disconnected.
+1758448500: New connection from 172.18.0.6:39014 on port 1883.
+1758448500: New client connected from 172.18.0.6:39014 as auto-F8285FC4-C3E0-2F2C-F9E8-327971774254 (p2, c1, k60, u'ipinfo').
+1758448500: Client auto-F8285FC4-C3E0-2F2C-F9E8-327971774254 disconnected.
+1758448673: Client php-mqtt-worker closed its connection.
+1758448674: New connection from 172.18.0.6:60982 on port 1883.
+1758448674: New client connected from 172.18.0.6:60982 as php-mqtt-worker (p1, c1, k60, u'ipinfo').
+1758449106: Client php-mqtt-worker closed its connection.
+1758449106: mosquitto version 2.0.22 terminating
+1758449106: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1758449110: mosquitto version 2.0.22 starting
+1758449110: Config loaded from /mosquitto/config/mosquitto.conf.
+1758449110: Warning: File /mosquitto/config/passwd has world readable permissions. Future versions will refuse to load this file.
+To fix this, use `chmod 0700 /mosquitto/config/passwd`.
+1758449110: Opening ipv4 listen socket on port 1883.
+1758449110: Opening ipv6 listen socket on port 1883.
+1758449110: mosquitto version 2.0.22 running
+1758449110: New connection from 172.18.0.1:58816 on port 1883.
+1758449110: New client connected from 172.18.0.1:58816 as mqtt-explorer-1e9e517d (p2, c1, k60, u'ipinfo').
+1758449111: New connection from 172.18.0.8:43806 on port 1883.
+1758449111: New client connected from 172.18.0.8:43806 as php-mqtt-worker (p1, c1, k60, u'ipinfo').
+1758449112: New connection from 172.18.0.6:47222 on port 1883.
+1758449112: New client connected from 172.18.0.6:47222 as auto-2EF78833-3174-6D9B-BF9B-545BC2359B89 (p2, c1, k60, u'ipinfo').
+1758449112: Client auto-2EF78833-3174-6D9B-BF9B-545BC2359B89 disconnected.
+1758449112: New connection from 172.18.0.6:47224 on port 1883.
+1758449112: New client connected from 172.18.0.6:47224 as auto-93EC9B35-DAAC-89FA-49C3-0E9E0295D02A (p2, c1, k60, u'ipinfo').
+1758449112: Client auto-93EC9B35-DAAC-89FA-49C3-0E9E0295D02A disconnected.
+1758449112: New connection from 172.18.0.6:47232 on port 1883.
+1758449112: New client connected from 172.18.0.6:47232 as auto-61C29384-89B5-A93F-70DD-33B098A13F67 (p2, c1, k60, u'ipinfo').
+1758449112: Client auto-61C29384-89B5-A93F-70DD-33B098A13F67 disconnected.
+1758449112: New connection from 172.18.0.6:47240 on port 1883.
+1758449112: New client connected from 172.18.0.6:47240 as auto-1A8291EC-FF5F-7A68-FD25-C5EA98548CEB (p2, c1, k60, u'ipinfo').
+1758449112: Client auto-1A8291EC-FF5F-7A68-FD25-C5EA98548CEB disconnected.
+1758449112: New connection from 172.18.0.6:47248 on port 1883.
+1758449112: New client connected from 172.18.0.6:47248 as auto-3DEC4FE7-F30B-319E-AA30-32C2C082E0A2 (p2, c1, k60, u'ipinfo').
+1758449112: Client auto-3DEC4FE7-F30B-319E-AA30-32C2C082E0A2 disconnected.
+1758449112: New connection from 172.18.0.6:47264 on port 1883.
+1758449112: New client connected from 172.18.0.6:47264 as auto-B75A0916-3318-BD97-262B-9B1FB6A695B3 (p2, c1, k60, u'ipinfo').
+1758449112: Client auto-B75A0916-3318-BD97-262B-9B1FB6A695B3 disconnected.
+1758449220: Client php-mqtt-worker closed its connection.
+1758449220: mosquitto version 2.0.22 terminating
+1758449220: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1758449227: mosquitto version 2.0.22 starting
+1758449227: Config loaded from /mosquitto/config/mosquitto.conf.
+1758449227: Warning: File /mosquitto/config/passwd has world readable permissions. Future versions will refuse to load this file.
+To fix this, use `chmod 0700 /mosquitto/config/passwd`.
+1758449227: Opening ipv4 listen socket on port 1883.
+1758449227: Opening ipv6 listen socket on port 1883.
+1758449227: mosquitto version 2.0.22 running
+1758449228: New connection from 172.18.0.1:43642 on port 1883.
+1758449228: New client connected from 172.18.0.1:43642 as mqtt-explorer-1e9e517d (p2, c1, k60, u'ipinfo').
+1758449229: New connection from 172.18.0.7:50924 on port 1883.
+1758449229: New client connected from 172.18.0.7:50924 as php-mqtt-worker (p1, c1, k60, u'ipinfo').
+1758449229: New connection from 172.18.0.6:58534 on port 1883.
+1758449229: New client connected from 172.18.0.6:58534 as auto-127EF10B-A6E4-0C3E-A47E-D41527E5AB88 (p2, c1, k60, u'ipinfo').
+1758449229: Client auto-127EF10B-A6E4-0C3E-A47E-D41527E5AB88 disconnected.
+1758449229: New connection from 172.18.0.6:58536 on port 1883.
+1758449229: New client connected from 172.18.0.6:58536 as auto-18F1907A-30A2-44FC-8DD8-E25E1F34AF19 (p2, c1, k60, u'ipinfo').
+1758449229: Client auto-18F1907A-30A2-44FC-8DD8-E25E1F34AF19 disconnected.
+1758449229: New connection from 172.18.0.6:58542 on port 1883.
+1758449229: New client connected from 172.18.0.6:58542 as auto-F53EF3F2-869B-DCBF-CED7-E5E5852687DB (p2, c1, k60, u'ipinfo').
+1758449229: Client auto-F53EF3F2-869B-DCBF-CED7-E5E5852687DB disconnected.
+1758449229: New connection from 172.18.0.6:58552 on port 1883.
+1758449229: New client connected from 172.18.0.6:58552 as auto-CF3840FD-6AC6-2442-F932-384FEF9D57E3 (p2, c1, k60, u'ipinfo').
+1758449229: Client auto-CF3840FD-6AC6-2442-F932-384FEF9D57E3 disconnected.
+1758449229: New connection from 172.18.0.6:58564 on port 1883.
+1758449229: New client connected from 172.18.0.6:58564 as auto-8F695809-137E-486C-1E30-7CE70D8820A4 (p2, c1, k60, u'ipinfo').
+1758449229: Client auto-8F695809-137E-486C-1E30-7CE70D8820A4 disconnected.
+1758449229: New connection from 172.18.0.6:58576 on port 1883.
+1758449229: New client connected from 172.18.0.6:58576 as auto-7FB09E66-71A1-A2F3-2BB3-A0DA855A7239 (p2, c1, k60, u'ipinfo').
+1758449229: Client auto-7FB09E66-71A1-A2F3-2BB3-A0DA855A7239 disconnected.
+1758449237: New connection from 172.18.0.5:43780 on port 1883.
+1758449237: New client connected from 172.18.0.5:43780 as rest-api (p1, c1, k10, u'ipinfo').
+1758449237: Client rest-api disconnected.
+1758449313: New connection from 172.18.0.5:60218 on port 1883.
+1758449313: New client connected from 172.18.0.5:60218 as rest-api (p1, c1, k10, u'ipinfo').
+1758449313: Client rest-api closed its connection.
+1758449373: New connection from 172.18.0.5:37656 on port 1883.
+1758449373: New client connected from 172.18.0.5:37656 as rest-api (p1, c1, k10, u'ipinfo').
+1758449373: Client rest-api disconnected.
+1758449394: New connection from 172.18.0.5:38362 on port 1883.
+1758449394: New client connected from 172.18.0.5:38362 as rest-api (p1, c1, k10, u'ipinfo').
+1758449394: Client rest-api disconnected.
+1758450980: Client mqtt-explorer-1e9e517d disconnected.
+1758451027: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1758452828: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1758454629: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1758455348: New connection from 172.18.0.1:60096 on port 1883.
+1758455348: New client connected from 172.18.0.1:60096 as mqtt-explorer-1e9e517d (p2, c1, k60, u'ipinfo').
+1758455644: Client php-mqtt-worker closed its connection.
+1758455644: mosquitto version 2.0.22 terminating
+1758455644: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1758460088: mosquitto version 2.0.22 starting
+1758460088: Config loaded from /mosquitto/config/mosquitto.conf.
+1758460088: Warning: File /mosquitto/config/passwd has world readable permissions. Future versions will refuse to load this file.
+To fix this, use `chmod 0700 /mosquitto/config/passwd`.
+1758460088: Opening ipv4 listen socket on port 1883.
+1758460088: Opening ipv6 listen socket on port 1883.
+1758460088: mosquitto version 2.0.22 running
+1758460088: New connection from 172.18.0.1:36454 on port 1883.
+1758460088: New client connected from 172.18.0.1:36454 as mqtt-explorer-1e9e517d (p2, c1, k60, u'ipinfo').
+1758460089: New connection from 172.18.0.7:59044 on port 1883.
+1758460089: New client connected from 172.18.0.7:59044 as php-mqtt-worker (p1, c1, k60, u'ipinfo').
+1758460090: New connection from 172.18.0.6:44876 on port 1883.
+1758460090: New client connected from 172.18.0.6:44876 as auto-C2BFF87C-B5ED-D522-E879-F5B1966AE6E1 (p2, c1, k60, u'ipinfo').
+1758460090: Client auto-C2BFF87C-B5ED-D522-E879-F5B1966AE6E1 disconnected.
+1758460090: New connection from 172.18.0.6:44888 on port 1883.
+1758460090: New client connected from 172.18.0.6:44888 as auto-B67145E7-D899-B289-FC9D-78CF9DC432ED (p2, c1, k60, u'ipinfo').
+1758460090: Client auto-B67145E7-D899-B289-FC9D-78CF9DC432ED disconnected.
+1758460090: New connection from 172.18.0.6:44892 on port 1883.
+1758460090: New client connected from 172.18.0.6:44892 as auto-9A19EF9A-6F45-FD35-153C-43EE052E3A60 (p2, c1, k60, u'ipinfo').
+1758460090: Client auto-9A19EF9A-6F45-FD35-153C-43EE052E3A60 disconnected.
+1758460090: New connection from 172.18.0.6:44902 on port 1883.
+1758460090: New client connected from 172.18.0.6:44902 as auto-AA8BD1D0-BF56-B929-5A24-0F95923C041A (p2, c1, k60, u'ipinfo').
+1758460090: Client auto-AA8BD1D0-BF56-B929-5A24-0F95923C041A disconnected.
+1758460090: New connection from 172.18.0.6:44916 on port 1883.
+1758460090: New client connected from 172.18.0.6:44916 as auto-70CDB0F5-1472-B7EC-AF24-26FD12235521 (p2, c1, k60, u'ipinfo').
+1758460090: Client auto-70CDB0F5-1472-B7EC-AF24-26FD12235521 disconnected.
+1758460090: New connection from 172.18.0.6:44920 on port 1883.
+1758460090: New client connected from 172.18.0.6:44920 as auto-FB9C1837-A999-7470-68E4-55C8AAD7F13E (p2, c1, k60, u'ipinfo').
+1758460090: Client auto-FB9C1837-A999-7470-68E4-55C8AAD7F13E disconnected.
+1758460335: Client php-mqtt-worker closed its connection.
+1758461480: New connection from 172.18.0.6:33186 on port 1883.
+1758461480: New client connected from 172.18.0.6:33186 as php-mqtt-worker (p1, c1, k60, u'ipinfo').
+1758461505: Client php-mqtt-worker closed its connection.
+1758461505: New connection from 172.18.0.6:44826 on port 1883.
+1758461505: New client connected from 172.18.0.6:44826 as php-mqtt-worker (p1, c1, k60, u'ipinfo').
+1758461570: Client php-mqtt-worker closed its connection.
+1758461646: New connection from 172.18.0.6:58466 on port 1883.
+1758461646: New client connected from 172.18.0.6:58466 as php-mqtt-worker (p1, c1, k60, u'ipinfo').
+1758461799: Client php-mqtt-worker closed its connection.
+1758461888: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1758462039: New connection from 172.18.0.6:40760 on port 1883.
+1758462039: New client connected from 172.18.0.6:40760 as php-mqtt-worker (p1, c1, k60, u'ipinfo').
+1758462301: Client mqtt-explorer-1e9e517d disconnected.
+1758463002: New connection from 172.18.0.1:55188 on port 1883.
+1758463002: New client connected from 172.18.0.1:55188 as mqtt-explorer-1e9e517d (p2, c1, k60, u'ipinfo').
+1758463003: Client php-mqtt-worker closed its connection.
+1758463003: New connection from 172.18.0.6:36978 on port 1883.
+1758463003: New client connected from 172.18.0.6:36978 as php-mqtt-worker (p1, c1, k60, u'ipinfo').
+1758463065: Client php-mqtt-worker closed its connection.
+1758463285: New connection from 172.18.0.6:38798 on port 1883.
+1758463285: New client connected from 172.18.0.6:38798 as php-mqtt-worker (p1, c1, k60, u'ipinfo').
+1758463553: Client mqtt-explorer-1e9e517d disconnected.
+1758463689: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1758463948: New connection from 172.18.0.4:40866 on port 1883.
+1758463948: New client connected from 172.18.0.4:40866 as rest-api (p1, c1, k10, u'ipinfo').
+1758463948: Client rest-api disconnected.
+1758465490: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1758467291: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1758468335: New connection from 172.18.0.4:46310 on port 1883.
+1758468335: New client connected from 172.18.0.4:46310 as rest-api (p1, c1, k10, u'ipinfo').
+1758468335: Client rest-api disconnected.
+1758469092: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1758470892: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1758472693: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1758474494: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1758475009: Client php-mqtt-worker closed its connection.
+1758475009: mosquitto version 2.0.22 terminating
+1758475009: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1758475069: mosquitto version 2.0.22 starting
+1758475069: Config loaded from /mosquitto/config/mosquitto.conf.
+1758475069: Warning: File /mosquitto/config/passwd has world readable permissions. Future versions will refuse to load this file.
+To fix this, use `chmod 0700 /mosquitto/config/passwd`.
+1758475069: Opening ipv4 listen socket on port 1883.
+1758475069: Opening ipv6 listen socket on port 1883.
+1758475069: mosquitto version 2.0.22 running
+1758475071: New connection from 172.18.0.8:40286 on port 1883.
+1758475071: New client connected from 172.18.0.8:40286 as php-mqtt-worker (p1, c1, k60, u'ipinfo').
+1758475071: New connection from 172.18.0.6:55724 on port 1883.
+1758475071: New client connected from 172.18.0.6:55724 as auto-3AAFF255-138F-BEB0-E626-3215589991AB (p2, c1, k60, u'ipinfo').
+1758475071: Client auto-3AAFF255-138F-BEB0-E626-3215589991AB disconnected.
+1758475071: New connection from 172.18.0.6:55736 on port 1883.
+1758475071: New client connected from 172.18.0.6:55736 as auto-FEA8FF2E-391C-7973-9995-B450217E4BC0 (p2, c1, k60, u'ipinfo').
+1758475071: Client auto-FEA8FF2E-391C-7973-9995-B450217E4BC0 disconnected.
+1758475071: New connection from 172.18.0.6:55748 on port 1883.
+1758475071: New client connected from 172.18.0.6:55748 as auto-E7821B96-29E7-5892-88F3-2F9B6D4685AB (p2, c1, k60, u'ipinfo').
+1758475071: Client auto-E7821B96-29E7-5892-88F3-2F9B6D4685AB disconnected.
+1758475071: New connection from 172.18.0.6:55760 on port 1883.
+1758475071: New client connected from 172.18.0.6:55760 as auto-93750C2E-C412-4A4A-1146-B1D2A386F500 (p2, c1, k60, u'ipinfo').
+1758475071: Client auto-93750C2E-C412-4A4A-1146-B1D2A386F500 disconnected.
+1758475071: New connection from 172.18.0.6:55766 on port 1883.
+1758475071: New client connected from 172.18.0.6:55766 as auto-99F73830-6C7F-2553-E85F-2E17CEAFBFB0 (p2, c1, k60, u'ipinfo').
+1758475071: Client auto-99F73830-6C7F-2553-E85F-2E17CEAFBFB0 disconnected.
+1758475071: New connection from 172.18.0.6:55768 on port 1883.
+1758475071: New client connected from 172.18.0.6:55768 as auto-B8CDE84B-453E-9A08-4FA1-CA6CABD2870C (p2, c1, k60, u'ipinfo').
+1758475071: Client auto-B8CDE84B-453E-9A08-4FA1-CA6CABD2870C disconnected.
+1758475085: New connection from 172.18.0.3:38940 on port 1883.
+1758475085: New client connected from 172.18.0.3:38940 as rest-api (p1, c1, k10, u'ipinfo').
+1758475085: Client rest-api disconnected.
